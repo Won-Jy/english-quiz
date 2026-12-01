@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T05:45:50.694823+00:00",
+  "personal_sources": [
+    "Flâner passer ou habiter",
+    "Columbarium I",
+    "Columbarium IV"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Flâner passer ou habiter",
+      "expression_key": null,
+      "sentence": "This exhibition ______ my journey through the rivers and rocks of the Cévennes, as well as the traces left by human presence.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. retraces",
+        "B. retells",
+        "C. rechecks",
+        "D. retreats"
+      ],
+      "answer": "A",
+      "explanation": "'retraces'가 정답입니다. 'retrace a journey'는 여정을 거슬러 되짚어간다는 뜻으로 전시 서문에 자주 쓰이는 표현입니다. 'retell'은 이야기를 다시 말하다는 뜻이라 의미가 다르고, 'recheck'와 'retreat'는 문맥에 맞지 않습니다. 작가노트에서 과거의 경험이나 장소를 다시 따라가는 과정을 설명할 때 유용하게 쓸 수 있습니다."
+    },
+    {
+      "id": 2,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Flâner passer ou habiter",
+      "expression_key": null,
+      "sentence": "I also integrated materials collected from the riverbed into concrete, creating sculptures that ______ hostile architectural structures.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. evoke",
+        "B. invoke",
+        "C. provoke",
+        "D. revoke"
+      ],
+      "answer": "A",
+      "explanation": "'evoke'가 정답입니다. evoke는 이미지나 감정, 분위기를 '불러일으키다'는 뜻으로 작품 설명에 자주 쓰입니다. invoke는 권위나 규칙을 '불러내다/호소하다', provoke는 부정적 반응을 '유발하다', revoke는 '취소하다'는 뜻이라 문맥에 맞지 않습니다. 재료가 떠올리게 하는 이미지를 설명할 때 evoke를 적극 활용해보세요."
+    },
+    {
+      "id": 3,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Flâner passer ou habiter",
+      "expression_key": null,
+      "sentence": "I also integrated materials collected from the riverbed into concrete, ______ sculptures that evoke hostile architectural structures.",
+      "dialogue": null,
+      "question": "콤마 뒤 빈칸에 들어갈 가장 자연스러운 형태를 고르세요.",
+      "options": [
+        "A. creating",
+        "B. create",
+        "C. created",
+        "D. to create"
+      ],
+      "answer": "A",
+      "explanation": "현재분사 'creating'이 정답입니다. 콤마 뒤에서 앞 절의 행위로 인한 결과를 동시에 설명하는 분사구문으로, '~해서 결과적으로 …을 만들어낸다'는 뉘앙스를 줍니다. 'to create'는 목적을 나타내어 의미가 약간 달라지고, 'create'나 'created'는 문법적으로 부적절합니다. 작업 설명에서 재료 결합의 결과물을 묘사할 때 이런 분사구문이 매우 유용합니다."
+    },
+    {
+      "id": 4,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Columbarium IV",
+      "expression_key": null,
+      "sentence": "I drew inspiration from a practice common in funerary traditions of enclosing the deceased's body within a form that represents their social identity, and from ______ relationship this creates between container and content.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 관사(또는 한정사)를 고르세요.",
+      "options": [
+        "A. the",
+        "B. a",
+        "C. (no article)",
+        "D. this"
+      ],
+      "answer": "A",
+      "explanation": "'the'가 정답입니다. 'relationship'은 바로 앞 문장에서 암시된 특정한 관계(container와 content 사이)를 가리키므로 정관사 the가 필요합니다. 'a'는 비한정적 의미라 특정성이 사라지고, 무관사는 추상명사가 특정 대상을 가리킬 때 부자연스러우며, 'this'는 이미 뒤에 another relative clause가 있어 중복됩니다."
+    },
+    {
+      "id": 5,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "Africom is working with its Gulf ally to conduct an expansive deadly airstrikes campaign that is killing civilians with ______.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. impunity",
+        "B. immunity",
+        "C. imminence",
+        "D. impetus"
+      ],
+      "answer": "A",
+      "explanation": "'with impunity'는 '처벌받지 않고'라는 뜻의 고정 표현으로 정답입니다. 'immunity'는 면역이나 법적 면책이라는 전혀 다른 의미이고, 'imminence'(임박함)와 'impetus'(추진력)는 문맥상 맞지 않습니다."
+    },
+    {
+      "id": 6,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "The campaign is so ______ that neither side is willing to share details.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. covert",
+        "B. coveted",
+        "C. overt",
+        "D. covered"
+      ],
+      "answer": "A",
+      "explanation": "'covert'(은밀한)가 정답입니다. 'overt'는 정반대로 '공공연한'이라는 뜻이라 오답이고, 'coveted'(탐나는)와 'covered'(덮인)는 발음은 비슷하지만 의미가 전혀 다릅니다."
+    },
+    {
+      "id": 7,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "Since 2016, I ______ several pigeons as part of my ongoing Columbarium project.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 시제를 고르세요.",
+      "options": [
+        "A. have buried",
+        "B. buried",
+        "C. had buried",
+        "D. bury"
+      ],
+      "answer": "A",
+      "explanation": "'since 2016'과 함께 과거부터 현재까지 이어지는 행위를 나타낼 때는 현재완료 'have buried'가 맞습니다. 단순과거 'buried'는 since와 함께 쓸 수 없고, 'had buried'(과거완료)는 더 이전 시점 기준이 필요해 여기선 부적절합니다."
+    },
+    {
+      "id": 8,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "The project aims to document fragile ecosystems, preserve endangered traditions, and ______ local communities.",
+      "dialogue": null,
+      "question": "병렬구조상 빈칸에 가장 적절한 형태를 고르세요.",
+      "options": [
+        "A. engage",
+        "B. engaging",
+        "C. engagement",
+        "D. to engage"
+      ],
+      "answer": "A",
+      "explanation": "'to document, preserve, and engage'처럼 to 뒤에 오는 동사들은 모두 원형으로 병렬을 이루어야 하므로 'engage'가 정답입니다. 'engaging'과 'engagement'는 품사가 달라 병렬이 깨지고, 'to engage'는 to를 불필요하게 반복한 형태입니다."
+    },
+    {
+      "id": 9,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "I'm drawing a blank",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "What was the name of that café we went to last week?"
+        },
+        {
+          "speaker": "B",
+          "line": "Hmm, it's on the tip of my tongue."
+        },
+        {
+          "speaker": "A",
+          "line": "Was it something like 'Luna' or 'Lumo'?"
+        },
+        {
+          "speaker": "B",
+          "line": "I really don't know, I'm totally ______ right now."
+        }
+      ],
+      "question": "마지막 대화에 들어갈 가장 적절한 표현을 고르세요.",
+      "options": [
+        "A. drawing a blank",
+        "B. losing my marbles",
+        "C. hitting a wall",
+        "D. spacing out"
+      ],
+      "answer": "A",
+      "explanation": "'drawing a blank'는 '머리가 하얘지다, 기억이 안 난다'는 뜻으로 이 상황에 정확히 맞습니다. 'spacing out'은 멍하니 딴생각하다, 'hitting a wall'은 작업 등이 막혀 진전이 없다, 'losing my marbles'는 정신이 나가다/미쳐가다는 뜻으로 모두 이 문맥과는 다릅니다."
+    },
+    {
+      "id": 10,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "let's agree to disagree",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "I still think cats are better than dogs."
+        },
+        {
+          "speaker": "B",
+          "line": "No way, dogs are way more loyal."
+        },
+        {
+          "speaker": "A",
+          "line": "We're clearly never going to agree on this."
+        },
+        {
+          "speaker": "B",
+          "line": "Fine, ______."
+        }
+      ],
+      "question": "마지막 대화에 들어갈 가장 적절한 표현을 고르세요.",
+      "options": [
+        "A. let's agree to disagree",
+        "B. let's call it even",
+        "C. let's leave it at that",
+        "D. let's split the difference"
+      ],
+      "answer": "A",
+      "explanation": "'let's agree to disagree'는 '서로 생각이 다른 걸로 하자'는 뜻으로 의견 차이를 인정하고 넘어갈 때 쓰는 표현입니다. 'let's call it even'은 빚이나 갈등을 비긴 걸로 하자, 'let's leave it at that'은 화제를 그만 끝내자, 'let's split the difference'는 중간 지점에서 타협하자는 뜻으로 모두 이 상황과는 다릅니다."
+    }
+  ]
+}
