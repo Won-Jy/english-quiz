@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T17:16:32.026249+00:00",
+  "personal_sources": [
+    "Columbarium IV",
+    "About Warding",
+    "Grotto"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Columbarium IV",
+      "expression_key": null,
+      "sentence": "Hunters place these decoys in fields to simulate a flock of pigeons feeding, in order to ______ real pigeons in.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. lure",
+        "B. attract",
+        "C. seduce",
+        "D. drag"
+      ],
+      "answer": "A",
+      "explanation": "원문에서 실제로 쓰인 단어는 'lure'이며, 'lure ~ in'은 '유인해서 끌어들이다'라는 뜻의 관용적 결합이다. 'attract'는 의미는 비슷하지만 'in'과 자연스럽게 결합하지 않아 어색하다. 작가노트에서 유인·함정의 이미지를 설명할 때 'lure in'을 쓰면 더 생생한 뉘앙스를 전달할 수 있다."
+    },
+    {
+      "id": 2,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Grotto",
+      "expression_key": null,
+      "sentence": "The building had previously housed welfare services before being sold to a private developer and ______ for demolition as part of a new real-estate project.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. slated",
+        "B. scheduled",
+        "C. destined",
+        "D. marked"
+      ],
+      "answer": "A",
+      "explanation": "'slated for demolition'은 건축·도시 관련 글에서 '철거 예정인'이라는 뜻으로 매우 흔히 쓰이는 관용 표현이다. 'scheduled'도 문법적으로는 가능하지만 건물의 운명을 말할 때는 'slated'가 훨씬 전형적인 콜로케이션이다. 전시 서문에서 공간의 역사를 설명할 때 이 표현을 써보면 좋다."
+    },
+    {
+      "id": 3,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Columbarium IV",
+      "expression_key": null,
+      "sentence": "I took an appelant pigeon sold cheaply in the hunting section of Decathlon, split it into two parts — a lid and a base — and ______ it in clear resin.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 동사 형태를 고르세요.",
+      "options": [
+        "A. reproduce",
+        "B. reproduced",
+        "C. reproducing",
+        "D. to reproduce"
+      ],
+      "answer": "B",
+      "explanation": "took, split, reproduced 세 동사가 모두 과거형으로 병렬 구조를 이루어야 문장이 매끄럽다. 원형이나 -ing형을 쓰면 병렬성이 깨져 비문이 된다. 작업 과정을 나열할 때는 동사 시제를 동일하게 맞추는 것이 작가노트 작성에서 중요하다."
+    },
+    {
+      "id": 4,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Grotto",
+      "expression_key": null,
+      "sentence": "______ to begin from this place and make work specifically for it, in February 2021 I set up a tent in the basement.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 형태를 고르세요.",
+      "options": [
+        "A. Want",
+        "B. Wanted",
+        "C. Wanting",
+        "D. To want"
+      ],
+      "answer": "C",
+      "explanation": "'Wanting to...'는 현재분사구로 이유·배경을 주절에 자연스럽게 연결해주는 표현이다. 'Wanted'를 쓰면 독립된 절이 되어 접속사 없이 주절과 연결될 수 없으므로 비문이 된다. 동기와 행동을 한 문장에 압축해 담을 때 분사구문이 작가노트에서 유용하다."
+    },
+    {
+      "id": 5,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "The installation of the windows is the last step in the restoration of Notre Dame after the 2019 fire that ______ the twelfth-century UNESCO site.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. devastated",
+        "B. elevated",
+        "C. renovated",
+        "D. decorated"
+      ],
+      "answer": "A",
+      "explanation": "'devastated'는 원문의 단어로 화재가 대성당을 완전히 파괴했다는 의미를 정확히 전달한다. elevated, renovated, decorated는 모두 파괴와는 반대되거나 무관한 의미라 문맥에 맞지 않는다."
+    },
+    {
+      "id": 6,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "Daniel Ojukwu and his editor-in-chief were this week ______ in custody over charges related to cyberstalking and defamation.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. remanded",
+        "B. released",
+        "C. acquitted",
+        "D. suspended"
+      ],
+      "answer": "A",
+      "explanation": "'remanded in custody'는 법률 기사에서 자주 쓰이는 표현으로 '구속되다'라는 뜻이다. released(석방되다)나 acquitted(무죄 선고받다)는 정반대의 의미이므로 문맥과 맞지 않는다."
+    },
+    {
+      "id": 7,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "The curator said, 'The exhibition will open next month.' → The curator told me that the exhibition ______ the following month.",
+      "dialogue": null,
+      "question": "간접화법으로 바꿀 때 빈칸에 들어갈 가장 적절한 형태를 고르세요.",
+      "options": [
+        "A. will open",
+        "B. would open",
+        "C. opens",
+        "D. had opened"
+      ],
+      "answer": "B",
+      "explanation": "전달동사가 과거형(told)일 때 인용문의 시제도 한 단계 뒤로 당겨지므로 will은 would로 바뀐다. will open을 그대로 쓰면 영어의 시제 일치(backshift) 규칙을 어기게 된다."
+    },
+    {
+      "id": 8,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "My studio, ______ is located in the basement of a soon-to-be-demolished building, floods every winter.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 관계대명사를 고르세요.",
+      "options": [
+        "A. that",
+        "B. which",
+        "C. who",
+        "D. whom"
+      ],
+      "answer": "B",
+      "explanation": "콤마로 분리된 관계절은 비제한적 용법이며, 비제한적 관계절에서는 that을 쓸 수 없고 which를 사용해야 한다. that은 제한적 관계절에서만 쓰이므로 이 문장에서는 오답이다."
+    },
+    {
+      "id": 9,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "put someone off",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "Are you going to try that new gym again?"
+        },
+        {
+          "speaker": "B",
+          "line": "I signed up, but the trainer was really rude on my first visit."
+        },
+        {
+          "speaker": "A",
+          "line": "Oh, that's a shame."
+        },
+        {
+          "speaker": "B",
+          "line": "Yeah, it completely ______ going again."
+        }
+      ],
+      "question": "마지막 대사의 빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. put me off",
+        "B. let me down",
+        "C. turned me away",
+        "D. freaked me out"
+      ],
+      "answer": "A",
+      "explanation": "'put someone off'는 어떤 경험 때문에 흥미나 의욕을 잃게 된다는 뜻으로, 무례한 트레이너 때문에 다시 가고 싶지 않아졌다는 상황에 정확히 맞는다. 'let me down'은 누군가 나를 실망시켰다는 뜻, 'turned me away'는 입장을 거부당했다는 뜻, 'freaked me out'은 무섭거나 놀랐다는 뜻으로 이 상황과는 맞지 않는다."
+    },
+    {
+      "id": 10,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "that rings a bell",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "Have you met my cousin Jiho before?"
+        },
+        {
+          "speaker": "B",
+          "line": "Hmm, the name sounds familiar..."
+        },
+        {
+          "speaker": "A",
+          "line": "He was at my birthday party last year."
+        },
+        {
+          "speaker": "B",
+          "line": "Oh yeah, that ______."
+        }
+      ],
+      "question": "마지막 대사의 빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. rings a bell",
+        "B. hits the nail on the head",
+        "C. rings true",
+        "D. sounds like a broken record"
+      ],
+      "answer": "A",
+      "explanation": "'that rings a bell'은 '어디서 들어본 것 같다'는 뜻으로, 이름이 익숙하게 느껴지는 상황에 정확히 맞는다. 'hits the nail on the head'는 정확한 지적을 했다는 뜻, 'rings true'는 사실처럼 들린다는 뜻, 'sounds like a broken record'는 같은 말을 반복한다는 뜻으로 이 상황과는 맞지 않는다."
+    }
+  ]
+}
