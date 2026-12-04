@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T22:29:27.862277+00:00",
+  "personal_sources": [
+    "Homeless Drawings",
+    "Collection des contenants en plastique",
+    "Granit de rêve"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Homeless Drawings",
+      "expression_key": null,
+      "sentence": "The following summer, using the school's break period, I decided to spend about two months ______ in Paris, staying close to them and drawing what I saw.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 표현을 고르세요.",
+      "options": [
+        "A. sleeping rough",
+        "B. living rough",
+        "C. sleeping homeless",
+        "D. staying rough"
+      ],
+      "answer": "A",
+      "explanation": "'sleeping rough'는 '노숙하다'라는 뜻의 고정 표현으로, 특히 영국식 영어 예술/저널리즘 글쓰기에서 흔히 쓰인다. 'living rough'는 거친 생활 전반을 뜻해 '잠을 자는' 행위에 초점을 맞추지 못하고, 나머지 두 표현은 관용적이지 않다. 퍼포먼스의 신체적 조건을 서술할 때 이 표현을 적극적으로 활용해 보라."
+    },
+    {
+      "id": 2,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Collection des contenants en plastique",
+      "expression_key": null,
+      "sentence": "These were the everyday ______ of daily life, sorted by kind inside transparent plastic boxes.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 표현을 고르세요.",
+      "options": [
+        "A. residue",
+        "B. remains",
+        "C. debris",
+        "D. leftover"
+      ],
+      "answer": "A",
+      "explanation": "'residue'는 불가산명사로 '찌꺼기, 잔여물'을 뜻하며 일상의 흔적을 묘사하기에 적합하다. 'remains'는 주로 유해나 건축물 잔해를 가리키고, 'debris'는 부서진 물리적 파편을 뜻해 문맥에 맞지 않는다. 설치 작업의 '수집된 잔여물'을 설명할 때 매우 유용한 단어이다."
+    },
+    {
+      "id": 3,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Granit de rêve",
+      "expression_key": null,
+      "sentence": "______ only the stones encountered over the course of this journey, the algorithm produces images of granites that do not exist.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 자연스러운 구문을 고르세요.",
+      "options": [
+        "A. Having seen",
+        "B. Seeing",
+        "C. Having been seen",
+        "D. To see"
+      ],
+      "answer": "A",
+      "explanation": "'Having seen'은 완료분사 구문으로, 주절(이미지를 생성하는 행위)보다 먼저 일어난 동작(돌들을 '본' 것)을 나타낼 때 쓴다. 'Seeing'은 동시성을 암시하여 시간 관계가 부정확해진다. GAN 학습 과정처럼 선행 경험을 전제로 결과물을 설명할 때 이 구문이 유용하다."
+    },
+    {
+      "id": 4,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Homeless Drawings",
+      "expression_key": null,
+      "sentence": "I found myself hindered by a gap between the context of what I was drawing and the space ______ I was drawing it.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 격식에 맞는 표현을 고르세요.",
+      "options": [
+        "A. in which",
+        "B. where",
+        "C. at which",
+        "D. that"
+      ],
+      "answer": "A",
+      "explanation": "격식 있는 비평문체에서는 전치사+관계대명사 구조 'in which'가 'the context of...'와 평행 구조를 이루며 선호된다. 'where'도 문법적으로는 가능하지만 구어적이고 격식도가 낮아 예술 글쓰기에는 덜 적합하다."
+    },
+    {
+      "id": 5,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "A seizure ______ my sense of self, yet awareness remained.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. dissolved",
+        "B. diluted",
+        "C. dismissed",
+        "D. disposed"
+      ],
+      "answer": "A",
+      "explanation": "'dissolved'는 추상적 자아감각이 '해체되다/사라지다'라는 의미를 정확히 전달한다. 'diluted'는 농도가 희석된다는 뜻으로 완전한 상실을 나타내지 못하며, 나머지 두 단어는 이 문맥에서 의미가 통하지 않는다."
+    },
+    {
+      "id": 6,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "The sleek, sand-colored structure was inspired by the ______ of the Mississippi River, which flows just a block away from the institution.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. bluffs",
+        "B. shores",
+        "C. banks",
+        "D. slopes"
+      ],
+      "answer": "A",
+      "explanation": "'bluffs'는 강가의 가파른 절벽을 가리키는 지형학적 용어로 기사 원문에서 건축물의 형태적 영감을 설명하는 데 쓰였다. 'shores'는 단순히 물가를 뜻해 절벽 특유의 높이감과 조형성을 전달하지 못한다."
+    },
+    {
+      "id": 7,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "No sooner had she returned from her two-month journey ______ she began sorting the drawings into boxes.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 올바른 단어를 고르세요.",
+      "options": [
+        "A. than",
+        "B. when",
+        "C. that",
+        "D. as"
+      ],
+      "answer": "A",
+      "explanation": "'No sooner...than'은 고정된 상관접속사 쌍으로, 부정부사 도치 구문에서 'hardly...when'과 혼동하기 쉽다. 여기서는 'No sooner'가 쓰였으므로 반드시 'than'으로 짝을 맞춰야 한다."
+    },
+    {
+      "id": 8,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "By the time she returned to Paris, the gallery ______ the exhibition dates twice.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 올바른 시제를 고르세요.",
+      "options": [
+        "A. had already changed",
+        "B. has already changed",
+        "C. already changed",
+        "D. was already changing"
+      ],
+      "answer": "A",
+      "explanation": "'By the time'으로 시작하는 과거 시점 이전에 완료된 사건을 나타낼 때는 과거완료가 필요하다. 단순과거 'already changed'는 두 사건의 선후 관계를 명확히 드러내지 못해 어색하다."
+    },
+    {
+      "id": 9,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "it's a bit of a stretch",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "I think our neighbor's cat secretly runs the whole building."
+        },
+        {
+          "speaker": "B",
+          "line": "Based on what, exactly?"
+        },
+        {
+          "speaker": "A",
+          "line": "She always knows when deliveries are arriving."
+        },
+        {
+          "speaker": "B",
+          "line": "I mean, ______, don't you think?"
+        }
+      ],
+      "question": "빈칸에 들어갈 가장 적절한 표현을 고르세요.",
+      "options": [
+        "A. it's a bit of a stretch",
+        "B. that's a close call",
+        "C. that's the last straw",
+        "D. it's not my cup of tea"
+      ],
+      "answer": "A",
+      "explanation": "상대방의 주장이 다소 억지스럽다고 말할 때 'it's a bit of a stretch'를 쓴다. 'that's a close call'은 아슬아슬한 상황을, 'that's the last straw'는 인내의 한계를 넘었다는 뜻이며, 'it's not my cup of tea'는 단순히 취향이 아니라는 뜻으로 이 상황과 맞지 않는다."
+    },
+    {
+      "id": 10,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "that slipped through the cracks",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "Did you pay the electricity bill this month?"
+        },
+        {
+          "speaker": "B",
+          "line": "Wait, was I supposed to do that?"
+        },
+        {
+          "speaker": "A",
+          "line": "Yes! I asked you about it last week."
+        },
+        {
+          "speaker": "B",
+          "line": "Oh no, ______."
+        }
+      ],
+      "question": "빈칸에 들어갈 가장 적절한 표현을 고르세요.",
+      "options": [
+        "A. that slipped through the cracks",
+        "B. that's water under the bridge",
+        "C. that rings a bell",
+        "D. that's a long shot"
+      ],
+      "answer": "A",
+      "explanation": "'that slipped through the cracks'는 깜빡 잊고 놓친 일을 가리키는 표현으로 이 상황에 정확히 맞는다. 'water under the bridge'는 이미 지나간 일이니 신경 쓰지 말자는 뜻, 'rings a bell'은 기억이 날 듯하다는 뜻, 'a long shot'은 성공 가능성이 낮다는 뜻으로 모두 문맥과 어울리지 않는다."
+    }
+  ]
+}
