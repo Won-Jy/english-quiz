@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T01:18:08.244821+00:00",
+  "personal_sources": [
+    "Baignade",
+    "Premières pierres",
+    "Fantôme 3008"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Baignade",
+      "expression_key": null,
+      "sentence": "Here, the water moves like leisure water, but within a raw concrete basin, in an underground space, creating a ______ context.",
+      "dialogue": null,
+      "question": "빈칸에 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. heterotopic",
+        "B. heterogeneous",
+        "C. utopian",
+        "D. dystopian"
+      ],
+      "answer": "A",
+      "explanation": "'heterotopic'은 푸코의 개념으로, 일상 공간 속에 존재하는 '다른 질서의 공간'을 뜻하며 레저용 물과 지하 콘크리트 수조가 공존하는 역설적 상황을 정확히 묘사합니다. 'heterogeneous'는 단순히 '이질적인, 혼합된'이라는 뜻이라 공간의 특수한 성격을 설명하지 못합니다. 작가노트에서 공간의 이중적 성격을 강조할 때 이 용어를 적극 활용하면 좋습니다."
+    },
+    {
+      "id": 2,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Premières pierres",
+      "expression_key": null,
+      "sentence": "Concrete — crushed and fired stone — builds the city, and its ______ then returns wearing the appearance of stone.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. debris",
+        "B. wreckage",
+        "C. rubble",
+        "D. remnants"
+      ],
+      "answer": "A",
+      "explanation": "'debris'는 흩어진 작은 파편들을 뜻하며 원문에서 실제로 사용된 단어입니다. 'wreckage'는 주로 사고나 재난으로 파괴된 차량·구조물 전체를 가리켜 어울리지 않고, 'rubble'은 벽돌·돌의 더미를 뜻해 이미 다른 문장에서 쓰였습니다. 작가 노트에서 재료의 미세한 파편성을 강조하고 싶을 때는 'debris'가 더 정확합니다."
+    },
+    {
+      "id": 3,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Premières pierres",
+      "expression_key": null,
+      "sentence": "Since 2018, I ______ on Premières pierres, a series of \"fake stones\" made by printing images of rock onto fragments of concrete gathered in the city.",
+      "dialogue": null,
+      "question": "빈칸에 가장 적절한 시제를 고르세요.",
+      "options": [
+        "A. have been working",
+        "B. worked",
+        "C. am working",
+        "D. had worked"
+      ],
+      "answer": "A",
+      "explanation": "2018년부터 지금까지 계속되고 있는 작업을 나타낼 때는 현재완료진행형이 적절합니다. 'worked'는 과거에 끝난 일을 의미해 현재까지 이어지는 프로젝트 설명에 맞지 않습니다. 진행 중인 장기 프로젝트를 소개할 때 'Since + 연도, I have been working on...' 구문을 그대로 활용하면 좋습니다."
+    },
+    {
+      "id": 4,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Premières pierres",
+      "expression_key": null,
+      "sentence": "The work consists of two operations: ______ the concrete and transforming it.",
+      "dialogue": null,
+      "question": "병렬 구조상 빈칸에 가장 적절한 형태를 고르세요.",
+      "options": [
+        "A. collecting",
+        "B. collect",
+        "C. collection",
+        "D. to collect"
+      ],
+      "answer": "A",
+      "explanation": "뒤에 오는 'transforming'과 문법적으로 짝을 이루려면 동명사 형태인 'collecting'이 와야 합니다. 'collection'은 명사라서 동사구인 'transforming it'과 형태가 어긋나고, 'to collect'는 부정사로 병렬을 깨뜨립니다. 작업 과정을 나열할 때는 동명사 형태를 통일하는 습관을 들이면 문장이 훨씬 매끄러워집니다."
+    },
+    {
+      "id": 5,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "We must strive to be gracious readers with a honed sense of ______ who, having spent sufficient time with human-created language, approach the text without this precursory antipathy.",
+      "dialogue": null,
+      "question": "빈칸에 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. discernment",
+        "B. indifference",
+        "C. skepticism",
+        "D. curiosity"
+      ],
+      "answer": "A",
+      "explanation": "'discernment'는 섬세하게 판단하고 구별하는 능력을 뜻해, 글을 신중히 읽는 독자의 자질로 적절합니다. 'indifference'(무관심)나 'skepticism'(회의)은 오히려 글에 대한 거부감을 암시해 문맥과 반대됩니다. 고급 에세이에서 '분별력 있는 독자'를 표현할 때 유용한 단어입니다."
+    },
+    {
+      "id": 6,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "We must strive to approach the text without this precursory ______.",
+      "dialogue": null,
+      "question": "빈칸에 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. antipathy",
+        "B. empathy",
+        "C. apathy",
+        "D. sympathy"
+      ],
+      "answer": "A",
+      "explanation": "'antipathy'는 '강한 반감, 혐오'를 뜻하며, 글을 읽기도 전에 가지는 선입견적 거부감을 정확히 표현합니다. 'apathy'는 무관심, 'empathy'와 'sympathy'는 공감·동정을 뜻해 의미가 전혀 다릅니다. 철자가 비슷한 이 네 단어는 혼동하기 쉬우므로 의미 차이를 꼭 구분해 두세요."
+    },
+    {
+      "id": 7,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "It is essential that the artist ______ full control over the installation process.",
+      "dialogue": null,
+      "question": "빈칸에 가장 적절한 동사 형태를 고르세요.",
+      "options": [
+        "A. have",
+        "B. has",
+        "C. having",
+        "D. will have"
+      ],
+      "answer": "A",
+      "explanation": "'It is essential that...' 뒤에는 가정법 현재(주어 인칭에 상관없이 동사원형)가 와야 하므로 'have'가 정답입니다. 'has'는 일반 현재시제 일치를 따른 오답으로, 격식 있는 학술·예술 글쓰기에서는 가정법을 사용하는 것이 더 정확하고 품격 있습니다."
+    },
+    {
+      "id": 8,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "The social services building, ______ had stood in Nîmes for decades, was demolished in 2023.",
+      "dialogue": null,
+      "question": "비한정적 관계절에 알맞은 관계대명사를 고르세요.",
+      "options": [
+        "A. which",
+        "B. that",
+        "C. who",
+        "D. whose"
+      ],
+      "answer": "A",
+      "explanation": "콤마로 구분된 비한정적(non-defining) 관계절에는 'that'을 쓸 수 없고 반드시 'which'를 사용해야 합니다. 'who'는 사람을 가리킬 때 쓰이므로 건물(사물)에는 맞지 않습니다. 전시 서문에서 건물·작품에 부가 설명을 덧붙일 때 이 구분을 지키면 문장이 더 정확해집니다."
+    },
+    {
+      "id": 9,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "that's a stretch for my budget",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "I found a great sofa for our living room!"
+        },
+        {
+          "speaker": "B",
+          "line": "Nice, how much is it?"
+        },
+        {
+          "speaker": "A",
+          "line": "About 800 euros."
+        },
+        {
+          "speaker": "B",
+          "line": "Hmm, that's ______ for my budget right now."
+        }
+      ],
+      "question": "빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. a stretch",
+        "B. a steal",
+        "C. a breeze",
+        "D. a drag"
+      ],
+      "answer": "A",
+      "explanation": "'a stretch'는 '빠듯하다, 무리다'라는 뜻으로 예산에 부담된다는 의미에 정확히 맞습니다. 'a steal'은 반대로 '아주 싸게 산 물건'을 뜻하고, 'a breeze'는 '아주 쉬운 일', 'a drag'는 '지루하고 귀찮은 일'을 뜻해 모두 문맥과 맞지 않습니다."
+    },
+    {
+      "id": 10,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "it's a blessing in disguise",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "I can't believe you lost your keys and missed the bus."
+        },
+        {
+          "speaker": "B",
+          "line": "Yeah, but then I bumped into an old friend while waiting."
+        },
+        {
+          "speaker": "A",
+          "line": "Well, sounds like it was ______ after all."
+        }
+      ],
+      "question": "빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. a blessing in disguise",
+        "B. a wild goose chase",
+        "C. a close call",
+        "D. a piece of cake"
+      ],
+      "answer": "A",
+      "explanation": "'a blessing in disguise'는 '전화위복', 즉 불행처럼 보였지만 결과적으로 좋은 일이 된 상황을 뜻해 정확히 들어맞습니다. 'a wild goose chase'는 '헛수고', 'a close call'은 '아슬아슬한 상황', 'a piece of cake'는 '아주 쉬운 일'을 뜻해 모두 다른 의미입니다."
+    }
+  ]
+}
