@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T05:42:14.485557+00:00",
+  "personal_sources": [
+    "Columbarium IV",
+    "Fantôme 3008",
+    "Grotto"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Columbarium IV",
+      "expression_key": null,
+      "sentence": "These are realistic fake pigeon decoys, made in various materials and poses, that hunters place in fields to simulate a flock of pigeons feeding, in order to ______ real pigeons in.",
+      "dialogue": null,
+      "question": "다음 문장의 빈칸에 가장 알맞은 단어를 고르세요.",
+      "options": [
+        "A. lure",
+        "B. chase",
+        "C. hunt",
+        "D. guide"
+      ],
+      "answer": "A",
+      "explanation": "'lure'는 미끼로 유인한다는 뜻으로 디코이(decoy)의 기능과 정확히 호응합니다. 'chase'나 'hunt'는 쫓거나 사냥한다는 뜻이라 유인의 뉘앙스가 없고, 'guide'는 단순히 안내한다는 의미라 맥락에 맞지 않습니다. 작가노트에서 미끼·유인 전략을 설명할 때 'lure ... in' 구조를 활용하면 사냥의 은유를 효과적으로 살릴 수 있습니다."
+    },
+    {
+      "id": 2,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Fantôme 3008",
+      "expression_key": null,
+      "sentence": "This virtual space ______ objects and traces symbolizing the various functions the site fulfilled over the centuries.",
+      "dialogue": null,
+      "question": "다음 문장의 빈칸에 가장 알맞은 단어를 고르세요.",
+      "options": [
+        "A. combines",
+        "B. connects",
+        "C. intertwines",
+        "D. merges"
+      ],
+      "answer": "C",
+      "explanation": "'intertwines'는 여러 요소가 서로 얽혀 공존하는 모습을 시적으로 표현하는 단어로, 디지털 공간 속 사물과 흔적의 복합적 관계를 묘사하기에 적합합니다. 'combines'와 'connects'는 단순 결합을 뜻해 얽힘의 뉘앙스가 약합니다. 전시 서문에서 중첩된 시간의 레이어를 설명할 때 'intertwine'을 쓰면 더 입체적인 인상을 줄 수 있습니다."
+    },
+    {
+      "id": 3,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Columbarium IV",
+      "expression_key": null,
+      "sentence": "I took an appelant pigeon ______ cheaply in the hunting section of Decathlon, a major French sporting-goods retail chain, split it into two parts — a lid and a base — and reproduced it in clear resin.",
+      "dialogue": null,
+      "question": "다음 문장의 빈칸에 가장 알맞은 형태를 고르세요.",
+      "options": [
+        "A. sold",
+        "B. selling",
+        "C. that sell",
+        "D. which it sold"
+      ],
+      "answer": "A",
+      "explanation": "비둘기가 '팔린' 대상이므로 수동의 의미를 가진 과거분사 축약 관계절 'sold'가 맞습니다. 'selling'은 능동의 의미가 되어 비둘기가 파는 주체처럼 읽혀 어색합니다. 작품 재료의 출처를 간결히 설명할 때 과거분사 구문을 쓰면 문장을 더 압축적이고 전문적으로 만들 수 있습니다."
+    },
+    {
+      "id": 4,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Grotto",
+      "expression_key": null,
+      "sentence": "This exhibition grew out of the site-specific sculpture Grotto, of the same name, which ______ in the basement of the former Département du Gard social welfare building while it awaited demolition.",
+      "dialogue": null,
+      "question": "다음 문장의 빈칸에 가장 알맞은 시제를 고르세요.",
+      "options": [
+        "A. had been made",
+        "B. was made",
+        "C. has been made",
+        "D. is made"
+      ],
+      "answer": "A",
+      "explanation": "전시가 '자라난' 과거 시점보다 조각이 '만들어진' 사건이 더 앞서 일어났으므로 과거완료 'had been made'가 시간적 선후관계를 명확히 보여줍니다. 단순과거 'was made'를 쓰면 두 사건이 동시에 일어난 것처럼 모호해집니다. 작업 이력을 서술할 때 선행 사건에는 과거완료를 쓰면 시간의 층위를 분명히 전달할 수 있습니다."
+    },
+    {
+      "id": 5,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "The remains of the elephant, discovered at a site in Ethiopia, showed both cut marks from stone tools as well as tooth marks from animals, revealing early humans competed with wild carnivores for the ______, experts said.",
+      "dialogue": null,
+      "question": "다음 문장의 빈칸에 가장 알맞은 단어를 고르세요.",
+      "options": [
+        "A. carcass",
+        "B. corpse",
+        "C. cadaver",
+        "D. remains"
+      ],
+      "answer": "A",
+      "explanation": "'carcass'는 동물의 사체를 가리키는 전문 용어로 코끼리에 대한 이 기사 맥락에 정확히 들어맞습니다. 'corpse'와 'cadaver'는 주로 인간의 시신에 사용되는 단어라 어색하며, 'remains'는 이미 문장 앞부분에서 쓰여 반복을 피해야 합니다."
+    },
+    {
+      "id": 6,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "If you follow any artists, small magazines, or indie publishers on social media, you likely saw a lot of posts about Pioneer Works hosting Palantir's holiday party, and the ______ backlash.",
+      "dialogue": null,
+      "question": "다음 문장의 빈칸에 가장 알맞은 단어를 고르세요.",
+      "options": [
+        "A. preceding",
+        "B. consequent",
+        "C. subsequent",
+        "D. following"
+      ],
+      "answer": "C",
+      "explanation": "'subsequent'는 시간상 '그 다음에 일어난'이라는 의미로 격식 있는 기사체에 자주 쓰입니다. 'preceding'은 반대로 '이전의'라는 뜻이라 맞지 않고, 'consequent'는 단순한 시간 순서가 아니라 인과관계를 강조해 뉘앙스가 다릅니다."
+    },
+    {
+      "id": 7,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "While installing the piece, she stopped ______ at the decoys, suddenly noticing a hairline crack in the resin.",
+      "dialogue": null,
+      "question": "다음 문장의 빈칸에 가장 알맞은 형태를 고르세요.",
+      "options": [
+        "A. to look",
+        "B. looking",
+        "C. look",
+        "D. to looking"
+      ],
+      "answer": "A",
+      "explanation": "'stop to look'은 '보기 위해 하던 일을 멈추다'라는 목적의 부정사 구문으로, 균열을 발견하고 바라보기 위해 멈췄다는 문맥과 맞습니다. 'stop looking'은 '보는 행위 자체를 그만두다'라는 뜻이 되어 문맥상 반대의 의미가 됩니다."
+    },
+    {
+      "id": 8,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "Critics have attributed the shift in her practice ______ a long residency in rural France.",
+      "dialogue": null,
+      "question": "다음 문장의 빈칸에 가장 알맞은 전치사를 고르세요.",
+      "options": [
+        "A. to",
+        "B. with",
+        "C. for",
+        "D. on"
+      ],
+      "answer": "A",
+      "explanation": "'attribute A to B'는 'A의 원인을 B로 돌리다'라는 뜻의 고정 구문으로 전치사는 반드시 'to'를 씁니다. 'attribute ... with/for/on'은 영어에 존재하지 않는 조합입니다."
+    },
+    {
+      "id": 9,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "it's up in the air",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "Are we still going hiking this Saturday?"
+        },
+        {
+          "speaker": "B",
+          "line": "Not sure yet, the weather looks bad."
+        },
+        {
+          "speaker": "A",
+          "line": "So what's the plan then?"
+        },
+        {
+          "speaker": "B",
+          "line": "Honestly, it's still ______."
+        }
+      ],
+      "question": "마지막 대사의 빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. up in the air",
+        "B. written in stone",
+        "C. set in stone",
+        "D. down to the wire"
+      ],
+      "answer": "A",
+      "explanation": "'up in the air'는 '아직 미정이다'라는 뜻으로 날씨 때문에 계획이 확정되지 않은 상황에 딱 맞습니다. 'written in stone'과 'set in stone'은 오히려 '확정되어 변경 불가능하다'는 반대 의미이고, 'down to the wire'는 '마감 직전까지 간다'는 뜻이라 이 상황과 맞지 않습니다."
+    },
+    {
+      "id": 10,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "it's bugging me",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "You seem distracted. What's wrong?"
+        },
+        {
+          "speaker": "B",
+          "line": "I can't stop thinking about that argument we had."
+        },
+        {
+          "speaker": "A",
+          "line": "The one with your sister?"
+        },
+        {
+          "speaker": "B",
+          "line": "Yeah, it's really ______."
+        }
+      ],
+      "question": "마지막 대사의 빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. bugging me",
+        "B. cracking me up",
+        "C. freaking me out",
+        "D. killing me"
+      ],
+      "answer": "A",
+      "explanation": "'bugging me'는 '계속 신경 쓰인다'는 뜻으로 머릿속을 떠나지 않는 다툼에 대한 생각을 표현하기에 적합합니다. 'cracking me up'은 '너무 웃기다', 'freaking me out'은 '겁먹게/불안하게 만들다', 'killing me'는 '너무 웃기거나 괴로워 죽겠다'는 뜻이라 이 상황의 '신경 쓰임'과는 다릅니다."
+    }
+  ]
+}
