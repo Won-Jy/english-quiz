@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T07:37:00.612939+00:00",
+  "personal_sources": [
+    "Hostis",
+    "Grotto",
+    "Columbarium I"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Hostis",
+      "expression_key": null,
+      "sentence": "The exhibition « Hostis » takes place in the former premises of a Muslim funeral home, far ______ from the conventional universe of contemporary art.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 자연스러운 단어를 고르세요.",
+      "options": [
+        "A. removed",
+        "B. remote",
+        "C. distant",
+        "D. separated"
+      ],
+      "answer": "A",
+      "explanation": "'far removed from'은 '~와는 동떨어진'이라는 뜻의 고정 관용구로, 전시 공간과 일반적인 미술계 사이의 대조를 강조할 때 효과적입니다. 'far remote/distant/separated from'은 영어에서 자연스러운 조합이 아닙니다. 작가노트에서 장소나 주제의 이질성을 강조할 때 이 표현을 적극 활용해보세요."
+    },
+    {
+      "id": 2,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Grotto",
+      "expression_key": null,
+      "sentence": "The building had been sold to a private property developer and ______ for demolition as part of a new real-estate project.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. slated",
+        "B. scheduled",
+        "C. destined",
+        "D. doomed"
+      ],
+      "answer": "A",
+      "explanation": "'slated for demolition'은 건축·도시 관련 글에서 자주 쓰이는 공식적이고 건조한 표현으로 철거가 공식적으로 계획되어 있음을 나타냅니다. 'destined/doomed'은 운명적 뉘앙스가 강해 사실 서술에는 어울리지 않습니다. 건물의 역사를 서술할 때 'slated for'를 쓰면 중립적이면서도 전문적인 톤을 유지할 수 있습니다."
+    },
+    {
+      "id": 3,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Hostis",
+      "expression_key": null,
+      "sentence": "This neighborhood, a witness ______ the utopian architecture of the 1960s–70s Grands Ensembles, is currently marked by degradation and drug trafficking.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 올바른 전치사를 고르세요.",
+      "options": [
+        "A. to",
+        "B. of",
+        "C. for",
+        "D. with"
+      ],
+      "answer": "A",
+      "explanation": "'a witness to something'은 '~의 증인/목격자'라는 뜻의 고정된 전치사 결합입니다. 'witness of/for/with'는 문법적으로 어색합니다. 장소나 건축물을 의인화하여 역사의 증인으로 묘사할 때 이 구문을 그대로 활용할 수 있습니다."
+    },
+    {
+      "id": 4,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Grotto",
+      "expression_key": null,
+      "sentence": "I took the basement of this building as my studio and ______ there from 2020 to 2022.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 동사 형태를 고르세요.",
+      "options": [
+        "A. stayed",
+        "B. have stayed",
+        "C. was staying",
+        "D. would stay"
+      ],
+      "answer": "A",
+      "explanation": "'from 2020 to 2022'처럼 종료된 특정 기간이 명시되어 있으므로 'took'와 병렬을 이루는 단순과거 'stayed'가 맞습니다. 'have stayed'를 쓰면 행위가 현재까지 이어진다는 잘못된 의미가 됩니다. 작업 기간을 명확히 밝힐 때는 단순과거로 통일하세요."
+    },
+    {
+      "id": 5,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "All Eritreans have been banned from visiting the UK in an ______ move by the UK government.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. unprecedented",
+        "B. unpredictable",
+        "C. unparalleled",
+        "D. unexpected"
+      ],
+      "answer": "A",
+      "explanation": "'an unprecedented move'는 '전례 없는 조치'라는 뜻으로 정책이나 결정의 이례성을 나타낼 때 쓰는 전형적인 저널리즘 표현입니다. 'unpredictable/unexpected'는 결과를 예측할 수 없다는 뜻이라 맥락과 맞지 않습니다."
+    },
+    {
+      "id": 6,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "This followed the Eritrean government's refusal to take back criminals and ______ asylum seekers.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. rejected",
+        "B. refused",
+        "C. denied",
+        "D. dismissed"
+      ],
+      "answer": "A",
+      "explanation": "'rejected asylum seekers'는 난민 신청이 거부된 사람들을 가리키는 공식적이고 표준적인 표현입니다. 'refused/denied asylum seekers'는 문법적으로 어색하며, 'dismissed'는 신청서나 소송에는 쓰이지만 사람을 수식하는 관용 표현은 아닙니다."
+    },
+    {
+      "id": 7,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "The installation ______ several interrelated elements: soil, plant debris, and concrete rubble.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 올바른 표현을 고르세요.",
+      "options": [
+        "A. consists of",
+        "B. is consisted of",
+        "C. composes of",
+        "D. consists in"
+      ],
+      "answer": "A",
+      "explanation": "'consist of'는 능동태로만 쓰이는 동사로 'is consisted of'는 한국인 학습자들이 자주 범하는 오류입니다. 'compose'는 보통 수동태 'is composed of' 형태로 써야 하며, 'consist in'은 '본질이 ~에 있다'는 다른 의미입니다. 작품 구성 요소를 나열할 때는 'consists of'를 안전하게 사용하세요."
+    },
+    {
+      "id": 8,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "Looking back on the project, the artist admitted he ______ ended the sleeping experiment much earlier, given the nightmares he suffered.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 조동사 표현을 고르세요.",
+      "options": [
+        "A. should have",
+        "B. must have",
+        "C. needn't have",
+        "D. could have"
+      ],
+      "answer": "A",
+      "explanation": "'should have done'은 과거에 하지 않은 일에 대한 후회나 비판을 나타낼 때 사용합니다. 'must have'는 과거 사실에 대한 강한 추측, 'needn't have'는 하지 않아도 됐을 불필요한 행동, 'could have'는 단순한 과거의 가능성을 나타내므로 이 맥락의 '더 일찍 끝냈어야 했다'는 후회에는 맞지 않습니다."
+    },
+    {
+      "id": 9,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "let's get to the point",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "So you wanted to talk about splitting the rent?"
+        },
+        {
+          "speaker": "B",
+          "line": "Yeah, I've been meaning to bring it up all week."
+        },
+        {
+          "speaker": "A",
+          "line": "I only have five minutes before my class."
+        },
+        {
+          "speaker": "B",
+          "line": "Okay then, let's ______."
+        }
+      ],
+      "question": "B의 마지막 대사 빈칸에 들어갈 가장 적절한 표현을 고르세요.",
+      "options": [
+        "A. get to the point",
+        "B. break the ice",
+        "C. keep in touch",
+        "D. play it by ear"
+      ],
+      "answer": "A",
+      "explanation": "시간이 없다고 말한 A의 상황을 고려하면 B는 곧바로 본론으로 들어가자고 제안하는 것이 자연스러우므로 'get to the point'가 정답입니다. 'break the ice'는 어색한 분위기를 풀다, 'keep in touch'는 연락하고 지내다, 'play it by ais eye'(it by ear)는 상황을 봐가며 정하다라는 뜻으로 이 상황과는 맞지 않습니다."
+    },
+    {
+      "id": 10,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "it's worth a shot",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "My laptop won't turn on at all."
+        },
+        {
+          "speaker": "B",
+          "line": "Have you tried holding the power button for 30 seconds?"
+        },
+        {
+          "speaker": "A",
+          "line": "No, do you think that'll actually work?"
+        },
+        {
+          "speaker": "B",
+          "line": "Not sure, but it's ______."
+        }
+      ],
+      "question": "B의 마지막 대사 빈칸에 들어갈 가장 적절한 표현을 고르세요.",
+      "options": [
+        "A. worth a shot",
+        "B. worth your while",
+        "C. worth the wait",
+        "D. worth a mention"
+      ],
+      "answer": "A",
+      "explanation": "확실하지 않지만 한번 시도해볼 만하다는 의미이므로 'worth a shot'이 정답입니다. 'worth your while'은 시간을 들일 가치가 있다, 'worth the wait'는 기다릴 가치가 있다, 'worth a mention'은 언급할 가치가 있다는 뜻으로 '시도'의 맥락과는 다릅니다."
+    }
+  ]
+}
