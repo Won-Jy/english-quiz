@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T12:00:03.015261+00:00",
+  "personal_sources": [
+    "Columbarium I",
+    "Roulé-Lavé",
+    "Self-portrait"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Columbarium I",
+      "expression_key": null,
+      "sentence": "After days of ______, I decided to give him a burial.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요. (원문에서 실제로 사용된 단어)",
+      "options": [
+        "A. deliberation",
+        "B. consideration",
+        "C. hesitation",
+        "D. contemplation"
+      ],
+      "answer": "A",
+      "explanation": "원문에서는 'deliberation'을 사용해 '오랜 숙고 끝에'라는 의미를 전달했습니다. 'hesitation'은 '망설임'에 가까워 결정을 내리기까지의 적극적 사고 과정을 표현하기엔 약하고, 'consideration'은 더 포괄적이라 맥락상 덜 정확합니다. 작가노트에서 결정의 무게를 강조할 때 'deliberation'을 쓰면 더 신중하고 사려 깊은 인상을 줄 수 있습니다."
+    },
+    {
+      "id": 2,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Roulé-Lavé",
+      "expression_key": null,
+      "sentence": "Won Jy's works are often ______ with subtle humor, allowing complex issues to be expressed through light and poetic forms.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요. (원문에서 실제로 사용된 단어)",
+      "options": [
+        "A. tinged",
+        "B. mixed",
+        "C. filled",
+        "D. coated"
+      ],
+      "answer": "A",
+      "explanation": "'tinged with'는 '은은하게 ~이 가미된'이라는 뉘앙스로 작품에 스며든 미묘한 유머를 표현하기에 적합합니다. 'filled with'나 'coated with'는 과도하거나 표면적인 느낌을 주어 '미묘함(subtle)'과 어울리지 않습니다. 전시 서문에서 작품의 톤을 설명할 때 'tinged with'를 쓰면 절제된 우아함을 전달할 수 있습니다."
+    },
+    {
+      "id": 3,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Columbarium I",
+      "expression_key": null,
+      "sentence": "I brought down a pizza box from a meal I ______ a few days earlier, collected his body in it, and left it in the building's cellar for a few days.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 시제를 고르세요.",
+      "options": [
+        "A. had had",
+        "B. have had",
+        "C. was having",
+        "D. have"
+      ],
+      "answer": "A",
+      "explanation": "식사는 '상자를 가져온' 과거 시점보다 더 이전에 일어난 일이므로 과거완료(had had)가 필요합니다. 'have had'는 현재완료로 과거 서술 속에서 시제 일치가 어긋납니다. 작가노트에서 사건의 선후 관계를 분명히 할 때 과거완료를 적절히 쓰면 서사의 시간 흐름이 명확해집니다."
+    },
+    {
+      "id": 4,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Columbarium I",
+      "expression_key": null,
+      "sentence": "The way he lay in death, the size of the grate beneath him, and the proportions of his body upon it were so harmonious it felt like ______ mise en scène.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 관사를 고르세요.",
+      "options": [
+        "A. a",
+        "B. the",
+        "C. (no article)",
+        "D. his"
+      ],
+      "answer": "A",
+      "explanation": "'mise en scène'은 여기서 '하나의 특정한 연출된 장면'이라는 의미로 처음 언급되는 가산명사이므로 부정관사 'a'가 맞습니다. 'the'는 이미 특정된 대상을 지칭할 때 쓰이므로 이 문맥에는 맞지 않습니다. 추상적 개념을 구체적 사례로 환기시킬 때 관사 선택이 문장의 뉘앙스를 좌우한다는 점을 기억하세요."
+    },
+    {
+      "id": 5,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "Global ______, which earlier this year purchased the operator of New York's Independent Art Fair, has bought Clarion Events, organizer of a biennial weapons fair.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. conglomerate",
+        "B. corporation",
+        "C. consortium",
+        "D. cartel"
+      ],
+      "answer": "A",
+      "explanation": "'conglomerate'는 여러 사업 분야를 가진 대기업을 뜻하며 기사에서 Informa의 다각화된 사업 구조를 설명하는 데 정확히 들어맞습니다. 'consortium'은 공동 목적을 위한 조직체 연합을 뜻해 단일 대기업 구조와는 다릅니다. 'cartel'은 가격 담합 등 불법적 뉘앙스가 있어 맥락에 부적절합니다."
+    },
+    {
+      "id": 6,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "The soldiers... pushed and ______ them into the woods, shooting dead one of Adele's friends who refused to walk any further.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. herded",
+        "B. chased",
+        "C. dragged",
+        "D. drove"
+      ],
+      "answer": "A",
+      "explanation": "'herded'는 사람을 가축처럼 몰아가는 비인간적인 폭력적 상황을 묘사할 때 쓰이는 정확한 단어입니다. 'chased'는 뒤쫓는 행위에 초점이 있어 '몰아넣다'의 강제성이 부족합니다. 'dragged'는 신체 접촉을 통한 끌기를 의미해 집단을 숲으로 몰아넣는 장면과는 다소 어긋납니다."
+    },
+    {
+      "id": 7,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "It is essential that the artist ______ full control over how the work is installed.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 형태를 고르세요. (가정법 현재 구문)",
+      "options": [
+        "A. have",
+        "B. has",
+        "C. having",
+        "D. had"
+      ],
+      "answer": "A",
+      "explanation": "'It is essential that'와 같은 요구/필요를 나타내는 표현 뒤에는 주어의 인칭과 무관하게 동사 원형을 쓰는 가정법 현재(subjunctive)가 와야 합니다. 'has'는 일반적인 직설법 현재형으로 격식 있는 가정법 구문에는 맞지 않습니다. 그랜트 신청서 등 공식적인 글에서 이 구조를 정확히 쓰면 문장이 훨씬 격식 있게 들립니다."
+    },
+    {
+      "id": 8,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "If I ______ the pigeon earlier, I would have been able to document its natural decay process.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 형태를 고르세요. (가정법 과거완료)",
+      "options": [
+        "A. had found",
+        "B. found",
+        "C. would find",
+        "D. have found"
+      ],
+      "answer": "A",
+      "explanation": "주절이 'would have been able to'로 과거의 가상 결과를 나타내므로, if절은 3조건문 형태인 과거완료(had found)가 와야 합니다. 'found'는 2조건문(가정법 과거)에 쓰이는 형태로 현재나 미래의 가정을 나타내 시제가 맞지 않습니다. 과거 사건에 대한 아쉬움이나 가상의 다른 결과를 서술할 때 3조건문을 정확히 구사하면 글의 설득력이 높아집니다."
+    },
+    {
+      "id": 9,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "I'll take a rain check",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "Want to grab coffee this afternoon?"
+        },
+        {
+          "speaker": "B",
+          "line": "I'd love to, but I have a dentist appointment."
+        },
+        {
+          "speaker": "A",
+          "line": "No worries, maybe another time?"
+        },
+        {
+          "speaker": "B",
+          "line": "Yeah, I'll ______ on that."
+        }
+      ],
+      "question": "빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. take a rain check",
+        "B. hold my horses",
+        "C. call it a day",
+        "D. bite the bullet"
+      ],
+      "answer": "A",
+      "explanation": "'take a rain check'은 지금은 못 하지만 나중에 다시 하자는 제안을 수락할 때 쓰는 표현으로, 치과 약속 때문에 커피를 미루는 상황에 정확히 맞습니다. 'hold my horses'는 '성급하게 굴지 마, 잠깐 기다려'라는 뜻이고, 'call it a day'는 '오늘 일은 여기까지 하자(하던 일을 끝내다)'라는 의미이며, 'bite the bullet'은 '싫지만 어쩔 수 없이 받아들이다'라는 뜻으로 모두 이 상황과는 맞지 않습니다."
+    },
+    {
+      "id": 10,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "I'm swamped until Friday",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "Can you help me move this weekend?"
+        },
+        {
+          "speaker": "B",
+          "line": "Sorry, I can't right now."
+        },
+        {
+          "speaker": "A",
+          "line": "Why, what's going on?"
+        },
+        {
+          "speaker": "B",
+          "line": "I'm ______ until Friday."
+        }
+      ],
+      "question": "빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. swamped",
+        "B. over the moon",
+        "C. under the weather",
+        "D. on cloud nine"
+      ],
+      "answer": "A",
+      "explanation": "'swamped'는 '정신없이 바쁘다'는 뜻으로 금요일까지 일이 많아 도와줄 수 없는 상황과 정확히 맞습니다. 'over the moon'과 'on cloud nine'은 둘 다 '매우 기쁘다'는 뜻이고, 'under the weather'는 '몸이 좀 안 좋다'는 뜻으로 모두 이 맥락과는 어울리지 않습니다."
+    }
+  ]
+}
