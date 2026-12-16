@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T07:23:23.757400+00:00",
+  "personal_sources": [
+    "Flâner passer ou habiter",
+    "Premières pierres",
+    "Premières pierres II"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Flâner passer ou habiter",
+      "expression_key": null,
+      "sentence": "This exhibition ______ my journey through the rivers and rocks of the Cévennes, as well as the traces left by human presence.",
+      "dialogue": null,
+      "question": "빈칸에 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. retraces",
+        "B. retells",
+        "C. retrieves",
+        "D. restores"
+      ],
+      "answer": "A",
+      "explanation": "'retrace'는 '지나온 길이나 과정을 다시 따라가다'라는 뜻으로, 전시가 작가의 여정을 되짚는다는 의미에 정확히 맞습니다. 'retell'은 이야기를 다시 말하는 것이고 'retrieve/restore'는 물건을 되찾거나 복원하는 것이라 문맥에 맞지 않습니다. 작가노트에서 전시의 서사적 흐름을 설명할 때 'retrace a journey'는 매우 유용한 표현입니다."
+    },
+    {
+      "id": 2,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Premières pierres",
+      "expression_key": null,
+      "sentence": "Concrete — crushed and fired stone — builds the city, and its ______ then returns wearing the appearance of stone.",
+      "dialogue": null,
+      "question": "빈칸에 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. debris",
+        "B. rubbish",
+        "C. remnant",
+        "D. wreckage"
+      ],
+      "answer": "A",
+      "explanation": "'debris'는 건물이나 구조물이 부서지고 남은 파편을 가리키는 불가산명사로, 건축 잔해를 다룰 때 가장 정확한 단어입니다. 'rubbish'는 쓰레기라는 일상적 의미가 강하고, 'remnant'는 가산명사로 형태가 다르며, 'wreckage'는 주로 사고나 재난 잔해에 쓰입니다. 작업 설명에서 콘크리트 파편을 지칭할 때 'debris'를 쓰면 더 건축적이고 전문적인 어조가 됩니다."
+    },
+    {
+      "id": 3,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Flâner passer ou habiter",
+      "expression_key": null,
+      "sentence": "I also integrated materials collected from the riverbed into concrete, ______ sculptures that evoke hostile architectural structures.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 자연스러운 형태를 고르세요.",
+      "options": [
+        "A. creating",
+        "B. created",
+        "C. to create",
+        "D. which created"
+      ],
+      "answer": "A",
+      "explanation": "현재분사 'creating'은 앞선 행위의 결과를 자연스럽게 이어 설명하는 분사구문으로, 작가 서술에서 '~해서 결국 ~을 만들어낸다'는 뉘앙스에 적합합니다. 'to create'는 목적을 나타내어 의미가 달라지고, 'created'는 수동의 완료를 의미해 어색하며, 'which created'는 문법적으로 가능하지만 더 장황합니다. 작업 설명에서 결과를 자연스럽게 덧붙일 때 이 분사구문 패턴을 적극 활용해보세요."
+    },
+    {
+      "id": 4,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Premières pierres",
+      "expression_key": null,
+      "sentence": "Since 2018, I ______ on Premières pierres, a series of \"fake stones\" made by printing images of rock onto fragments of concrete gathered in the city.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 시제를 고르세요.",
+      "options": [
+        "A. have been working",
+        "B. worked",
+        "C. am working",
+        "D. had worked"
+      ],
+      "answer": "A",
+      "explanation": "현재완료진행형은 2018년에 시작되어 지금까지 계속 진행 중인 작업을 설명할 때 정확합니다. 'worked'는 끝난 과거의 일처럼 들려 현재 진행 중인 시리즈 설명에 맞지 않고, 'am working'은 시작 시점을 포함하지 못합니다. 지속 중인 작업 시리즈를 소개할 때는 'Since + 연도, I have been working on...' 구문을 기억해두면 좋습니다."
+    },
+    {
+      "id": 5,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "He ______ the institution's previous director, taking charge of programming, research, and international partnerships.",
+      "dialogue": null,
+      "question": "빈칸에 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. succeeds",
+        "B. precedes",
+        "C. supersedes",
+        "D. exceeds"
+      ],
+      "answer": "A",
+      "explanation": "'succeed'는 '누군가의 뒤를 이어 직책을 맡다'라는 뜻으로 기사 속 인사 소식에 정확히 맞습니다. 'precede'는 반대로 앞서는 것을 뜻하고, 'supersede'는 낡은 것을 대체한다는 의미이며, 'exceed'는 양이나 정도를 넘어선다는 뜻이라 직책 승계와 무관합니다."
+    },
+    {
+      "id": 6,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "The soldiers, rifles ______ over their shoulders, appeared suddenly as Adele was planting beans in the fields.",
+      "dialogue": null,
+      "question": "빈칸에 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. slung",
+        "B. hung",
+        "C. slunged",
+        "D. swung"
+      ],
+      "answer": "A",
+      "explanation": "'sling'의 과거분사 'slung'은 총이나 가방을 끈으로 어깨에 걸치는 동작을 묘사할 때 쓰는 관용적 표현입니다. 'hung'도 문법적으로는 가능하지만 무기를 메는 상황에는 'slung'이 훨씬 자연스럽고, 'slunged'는 존재하지 않는 단어이며 'swung'은 '흔들다'라는 다른 동작을 뜻합니다."
+    },
+    {
+      "id": 7,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "The concrete fragments, ______ I collected from three different sites, were transformed through hydrographic printing.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 관계대명사를 고르세요.",
+      "options": [
+        "A. which",
+        "B. that",
+        "C. who",
+        "D. whom"
+      ],
+      "answer": "A",
+      "explanation": "쉼표로 둘러싸인 비제한적 관계절에서는 'that'을 쓸 수 없고 반드시 'which'를 써야 합니다. 'who/whom'은 사람을 가리킬 때 쓰는 관계대명사이므로 사물인 'fragments'에는 맞지 않습니다. 전시 설명에서 추가 정보를 덧붙일 때 쉼표+which 구조를 정확히 구분해 쓰는 것이 중요합니다."
+    },
+    {
+      "id": 8,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "Among the heaps of rubble collected from the demolition site ______ the fragments that best resemble stones.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 동사를 고르세요.",
+      "options": [
+        "A. is",
+        "B. are",
+        "C. was",
+        "D. has been"
+      ],
+      "answer": "B",
+      "explanation": "문장이 도치되어 실제 주어는 복수명사 'the fragments'이므로 동사는 'are'로 일치시켜야 합니다. 'is/was/has been'은 단수 동사 형태라 복수 주어와 맞지 않습니다. 'Among...' 으로 시작하는 도치 구문에서는 뒤에 오는 진짜 주어의 수를 확인하는 습관이 필요합니다."
+    },
+    {
+      "id": 9,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "something feels off",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "Did you lock the front door before we left?"
+        },
+        {
+          "speaker": "B",
+          "line": "I thought I did... but wait a second."
+        },
+        {
+          "speaker": "A",
+          "line": "What's wrong?"
+        },
+        {
+          "speaker": "B",
+          "line": "I don't know, ______."
+        }
+      ],
+      "question": "마지막 대사 빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. something feels off",
+        "B. that sounds great",
+        "C. it rings a bell",
+        "D. it goes without saying"
+      ],
+      "answer": "A",
+      "explanation": "'something feels off'는 뚜렷한 이유는 없지만 뭔가 찝찝하고 이상하다는 느낌을 표현할 때 쓰는 구어체 표현으로, 문을 잠갔는지 확신이 안 서는 상황에 딱 맞습니다. 'sounds great'는 긍정적 반응, 'rings a bell'은 '어디서 들어본 것 같다'(기억이 날 때), 'goes without saying'은 '말할 필요도 없다'는 뜻이라 이 상황과 맞지 않습니다."
+    },
+    {
+      "id": 10,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "that's par for me",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "You missed the bus again this morning?"
+        },
+        {
+          "speaker": "B",
+          "line": "Yeah, of course I did."
+        },
+        {
+          "speaker": "A",
+          "line": "That's so unlucky!"
+        },
+        {
+          "speaker": "B",
+          "line": "Nah, ______."
+        }
+      ],
+      "question": "마지막 대사 빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. that's par for me",
+        "B. that's the last straw",
+        "C. that's a piece of cake",
+        "D. that's not my cup of tea"
+      ],
+      "answer": "A",
+      "explanation": "'that's par for me'는 골프 용어 'par for the course'에서 유래한 표현으로, '나한텐 늘 있는 일이야'라는 체념 섞인 뉘앙스를 전달합니다. 'the last straw'는 더 이상 못 참을 한계점을 뜻하고, 'a piece of cake'는 아주 쉬운 일, 'not my cup of tea'는 내 취향이 아니라는 뜻이라 이 상황의 '늘 그렇다'는 의미와는 다릅니다."
+    }
+  ]
+}
