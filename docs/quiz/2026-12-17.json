@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T19:43:48.409185+00:00",
+  "personal_sources": [
+    "Premières pierres",
+    "Roulé-Lavé",
+    "Columbarium I"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Premières pierres",
+      "expression_key": null,
+      "sentence": "Concrete — crushed and fired stone — builds the city, and its ______ then returns wearing the appearance of stone.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. debris",
+        "B. rubble",
+        "C. wreckage",
+        "D. sediment"
+      ],
+      "answer": "A",
+      "explanation": "원문에서는 'debris'를 사용했는데, 흩어진 콘크리트 조각들이 각각 '돌의 모습'을 하고 돌아온다는 이미지와 잘 어울립니다. 'rubble'은 건물 잔해의 더미를 가리키는 집합명사라 개별 조각의 느낌이 약하고, 'wreckage'는 재난/사고의 잔해, 'sediment'는 침전물이라 문맥에 맞지 않습니다. 작가노트에서 개별 파편을 지칭할 때는 debris, 더미 전체를 말할 때는 rubble을 구분해 쓰면 좋습니다."
+    },
+    {
+      "id": 2,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Premières pierres",
+      "expression_key": null,
+      "sentence": "...and the ______ of rubble piled up at the municipal waste site (décharge municipale).",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. heaps",
+        "B. piles",
+        "C. mounds",
+        "D. stacks"
+      ],
+      "answer": "A",
+      "explanation": "원문 표현은 'heaps of rubble'로, 무질서하게 쌓인 큰 더미를 구어적으로 강조하는 관용 표현입니다. 'piles'도 가능하지만 heaps보다 격식적이고 덜 생생하며, 'mounds'는 작고 정돈된 흙더미, 'stacks'는 질서있게 쌓인 것을 뜻해 잔해더미에는 부적절합니다. 전시 텍스트에서 무너진 잔해를 묘사할 때 'heaps of rubble'을 그대로 익혀두면 유용합니다."
+    },
+    {
+      "id": 3,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Premières pierres",
+      "expression_key": null,
+      "sentence": "Since 2018, I ______ on Premières pierres, a series of \"fake stones\" made by printing images of rock onto fragments of concrete gathered in the city.",
+      "dialogue": null,
+      "question": "2018년부터 현재까지 계속되는 작업을 나타내기에 가장 적절한 형태를 고르세요.",
+      "options": [
+        "A. have been working",
+        "B. am working",
+        "C. have worked",
+        "D. was working"
+      ],
+      "answer": "A",
+      "explanation": "현재완료진행형 'have been working'은 2018년에 시작되어 지금도 계속 진행 중인 작업임을 자연스럽게 나타냅니다. 'have worked'는 완료된 뉘앙스가 강해 작업이 끝난 것처럼 들릴 수 있고, 'am working'은 시작 시점이 드러나지 않습니다. 작가노트에서 장기 진행 프로젝트를 소개할 때 'Since [연도], I have been working on...' 구조를 적극 활용하세요."
+    },
+    {
+      "id": 4,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Premières pierres",
+      "expression_key": null,
+      "sentence": "______ the light, smooth car parts with heavy, rough concrete, submerging them and lifting them back out — the gesture resembles a rite in which a being is plunged into water and raised again.",
+      "dialogue": null,
+      "question": "문장의 병렬구조에 맞게 빈칸에 들어갈 형태를 고르세요.",
+      "options": [
+        "A. Replacing",
+        "B. Replaced",
+        "C. To replace",
+        "D. Having replaced"
+      ],
+      "answer": "A",
+      "explanation": "뒤이어 나오는 'submerging'과 'lifting'이 모두 -ing 형태이므로 병렬구조를 맞추려면 'Replacing'이 되어야 합니다. 'Having replaced'는 완료의 의미를 더해 동시적 동작 나열의 흐름을 깨뜨립니다. 작업 과정을 나열할 때는 동사 형태를 통일하는 병렬구조가 가독성을 높입니다."
+    },
+    {
+      "id": 5,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the ______ of the country’s controversial anti-gay laws.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. repeal",
+        "B. enforcement",
+        "C. revision",
+        "D. ratification"
+      ],
+      "answer": "A",
+      "explanation": "'repeal'은 법을 공식적으로 폐지한다는 뜻으로, 기사에서 반동성애법 폐지 요구를 정확히 나타냅니다. 'enforcement'는 법 집행(강화), 'ratification'은 비준(새 법 채택)이라 반대 의미이고, 'revision'은 단순 수정이라 더 강한 어조인 'calling for'와 맞지 않습니다."
+    },
+    {
+      "id": 6,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "Uganda’s ______ president, Yoweri Museveni, made the comments in a series of posts on his official X account.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. autocratic",
+        "B. autonomous",
+        "C. aristocratic",
+        "D. bureaucratic"
+      ],
+      "answer": "A",
+      "explanation": "'autocratic'은 독재적인, 권력을 독점한 통치자를 뜻해 기사 맥락과 일치합니다. 'autonomous'(자치적인)는 철자가 비슷하지만 의미가 전혀 다르고, 'aristocratic'(귀족적인), 'bureaucratic'(관료적인)도 소리는 비슷하나 뜻이 다른 혼동어휘들입니다."
+    },
+    {
+      "id": 7,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "______ the installation over several weeks, the artist invited critics to view the work before the opening.",
+      "dialogue": null,
+      "question": "주절보다 먼저 완료된 행동을 나타내는 분사구문으로 가장 적절한 것을 고르세요.",
+      "options": [
+        "A. Having completed",
+        "B. Completing",
+        "C. Completed",
+        "D. To complete"
+      ],
+      "answer": "A",
+      "explanation": "완료분사 'Having completed'는 주절의 행동(초대)보다 먼저 끝난 일(설치 완료)을 명확히 나타냅니다. 'Completing'은 동시 동작처럼 들려 시간 순서가 모호해지고, 'Completed'는 수동의 의미라 작가 자신이 행한 행위를 나타내기에 부적절합니다."
+    },
+    {
+      "id": 8,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "It is essential that the curator ______ informed of any changes to the installation schedule.",
+      "dialogue": null,
+      "question": "가정법 현재(subjunctive)에 맞는 형태를 고르세요.",
+      "options": [
+        "A. be",
+        "B. is",
+        "C. was",
+        "D. will be"
+      ],
+      "answer": "A",
+      "explanation": "'It is essential that...' 뒤에는 인칭·시제에 상관없이 동사원형을 쓰는 가정법 현재가 옵니다. 'is'는 일상 구어에서 종종 쓰이지만 격식 있는 학술·전시 텍스트에서는 'be'가 정확한 표현입니다."
+    },
+    {
+      "id": 9,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "I'm holding out for something better",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "Did you take that studio apartment you saw?"
+        },
+        {
+          "speaker": "B",
+          "line": "No, it was tiny and the rent was still high."
+        },
+        {
+          "speaker": "A",
+          "line": "So are you still looking?"
+        },
+        {
+          "speaker": "B",
+          "line": "Yeah, I'm ______ for now."
+        }
+      ],
+      "question": "대화의 맥락에 맞는 표현을 고르세요.",
+      "options": [
+        "A. holding out",
+        "B. settling down",
+        "C. holding off",
+        "D. hanging in there"
+      ],
+      "answer": "A",
+      "explanation": "'holding out for something better'는 더 나은 조건을 기다리며 지금 상황을 받아들이지 않는다는 뜻으로 대화 맥락과 정확히 맞습니다. 'settling down'은 정착하여 안정된 생활을 시작한다는 뜻, 'holding off'는 결정을 미룬다는 뜻, 'hanging in there'는 힘든 상황을 버틴다는 뜻으로 각각 다른 상황에 쓰입니다."
+    },
+    {
+      "id": 10,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "I'm not up for it",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "Should we go to the gym after work?"
+        },
+        {
+          "speaker": "A",
+          "line": "Come on, it'll help you relax."
+        },
+        {
+          "speaker": "B",
+          "line": "I'm just really tired today."
+        },
+        {
+          "speaker": "B",
+          "line": "I'm ______ today."
+        }
+      ],
+      "question": "대화의 맥락에 맞는 표현을 고르세요.",
+      "options": [
+        "A. not up for it",
+        "B. over the moon",
+        "C. all ears",
+        "D. beside myself"
+      ],
+      "answer": "A",
+      "explanation": "'I'm not up for it'은 그럴 기분이 아니라는 뜻으로, 피곤해서 운동을 하고 싶지 않다는 대화 맥락에 정확히 맞습니다. 'over the moon'은 매우 기쁘다, 'all ears'는 경청할 준비가 되어 있다, 'beside myself'는 감정이 격해져 제정신이 아니라는 뜻으로 모두 다른 상황에서 쓰입니다."
+    }
+  ]
+}
