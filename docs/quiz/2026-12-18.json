@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T19:45:28.339659+00:00",
+  "personal_sources": [
+    "Residency at Maison Daura I",
+    "Baignade",
+    "Figure de pigeon"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Residency at Maison Daura I",
+      "expression_key": null,
+      "sentence": "The village, perched halfway up a gorge, was often ______ in the damp autumn clouds that give the area its distinctive landscape.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요. (안개 낀 분위기를 묘사하는 데 가장 적합한 표현)",
+      "options": [
+        "A. shrouded",
+        "B. covered",
+        "C. buried",
+        "D. layered"
+      ],
+      "answer": "A",
+      "explanation": "'shrouded in'은 안개나 구름에 신비롭게 뒤덮인 느낌을 전달하는 관용 표현으로, 전시 서문처럼 분위기를 묘사할 때 효과적입니다. 'covered in'도 문법적으로는 가능하지만 시적인 뉘앙스가 없어 원문의 분위기를 살리지 못합니다."
+    },
+    {
+      "id": 2,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Baignade",
+      "expression_key": null,
+      "sentence": "A ______ action carried out within Grotto with the young exiles who remained in the building, made possible by the repeated postponements of its demolition.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요. (계획되지 않고 자연스럽게 일어난 행위를 뜻함)",
+      "options": [
+        "A. spontaneous",
+        "B. impulsive",
+        "C. sudden",
+        "D. unplanned"
+      ],
+      "answer": "A",
+      "explanation": "'spontaneous'는 자연스럽고 즉흥적인 긍정적 뉘앙스를 가지며 예술적 행위 묘사에 자주 쓰입니다. 'impulsive'는 비슷해 보이지만 충동적이고 무모하다는 부정적 함의가 있어 퍼포먼스 설명에는 어울리지 않습니다."
+    },
+    {
+      "id": 3,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Residency at Maison Daura I",
+      "expression_key": null,
+      "sentence": "The curator and critic Andréanne Béguin stayed for about a week as well, ______ with each artist and writing a critical text as part of the process.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 자연스러운 형태를 고르세요. (동시에 일어난 두 행위를 병렬로 표현)",
+      "options": [
+        "A. engaging",
+        "B. engaged",
+        "C. to engage",
+        "D. having engaged"
+      ],
+      "answer": "A",
+      "explanation": "뒤에 이어지는 'writing'과 형태를 맞춰 현재분사 'engaging'을 써야 두 행위가 동시에 일어났다는 느낌이 병렬적으로 전달됩니다. 'engaged'를 쓰면 'stayed'와 똑같은 과거형이 되어 분사구문의 효과가 사라지고 문장이 단조로워집니다. 아티스트 레지던시 설명에서 이런 분사구문은 여러 활동을 자연스럽게 나열할 때 유용합니다."
+    },
+    {
+      "id": 4,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Residency at Maison Daura I",
+      "expression_key": null,
+      "sentence": "My residency largely consisted ______ exploring the Lot river and its natural rock formations.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 전치사를 고르세요.",
+      "options": [
+        "A. of",
+        "B. in",
+        "C. on",
+        "D. with"
+      ],
+      "answer": "A",
+      "explanation": "'consist of + 동명사'는 '~로 이루어지다'라는 뜻으로 활동의 구성 요소를 나열할 때 쓰는 표준 구문입니다. 'consist in'은 본질이나 핵심을 정의할 때 쓰이는 더 격식적이고 드문 용법이라 이 문맥에는 맞지 않습니다."
+    },
+    {
+      "id": 5,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "The war over childbirth ______ safety against sovereignty.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. pits",
+        "B. compares",
+        "C. weighs",
+        "D. opposes"
+      ],
+      "answer": "A",
+      "explanation": "'pit A against B'는 'A와 B를 대립시키다'라는 뜻의 관용 표현으로 두 가치가 충돌하는 상황을 설명할 때 자주 쓰입니다. 'opposes'는 뒤에 'against'를 쓸 수 없어 문법적으로 어색합니다."
+    },
+    {
+      "id": 6,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "...a step toward establishing security arrangements to replace Hamas rule of the war-______ territory.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. ravaged",
+        "B. ruined",
+        "C. destroyed",
+        "D. devastated"
+      ],
+      "answer": "A",
+      "explanation": "'war-ravaged'는 전쟁으로 황폐화된 지역을 묘사할 때 저널리즘에서 굳어진 연어(collocation)입니다. 'war-devastated'도 의미는 통하지만 실제 사용 빈도가 훨씬 낮아 자연스럽지 않습니다."
+    },
+    {
+      "id": 7,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "Over the past decade, she has produced ______ series of sculptures exploring memory, loss, and impermanence.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 관사를 고르세요.",
+      "options": [
+        "A. a",
+        "B. the",
+        "C. (no article)",
+        "D. an"
+      ],
+      "answer": "A",
+      "explanation": "'a series of'는 관용적으로 부정관사를 취하는 고정 표현으로, 'series'가 단수 취급되는 명사임에도 반드시 'a'가 붙습니다. 무관사를 쓰면 비문이 되며, 'the'는 이미 특정된 시리즈를 전제할 때만 가능합니다."
+    },
+    {
+      "id": 8,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "In her early work, she was more interested in capturing fleeting moments than in ______ permanent monuments.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 자연스러운 형태를 고르세요. (비교 구문에서의 병렬 구조)",
+      "options": [
+        "A. creating",
+        "B. to create",
+        "C. create",
+        "D. creation"
+      ],
+      "answer": "A",
+      "explanation": "비교 구문 'more interested in A than in B'에서 A자리에 동명사 'capturing'이 쓰였으므로 B자리도 동일하게 동명사 'creating'으로 맞춰야 병렬 구조가 유지됩니다. 'to create'나 명사 'creation'을 쓰면 문법적으로는 가능해도 병렬성이 깨져 어색한 문장이 됩니다."
+    },
+    {
+      "id": 9,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "that's beside the point",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "You forgot my birthday again this year."
+        },
+        {
+          "speaker": "B",
+          "line": "But I got you a great gift last year!"
+        },
+        {
+          "speaker": "A",
+          "line": "That's ______ — this year is what matters."
+        }
+      ],
+      "question": "마지막 대사의 빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. beside the point",
+        "B. none of your business",
+        "C. out of the question",
+        "D. not my problem"
+      ],
+      "answer": "A",
+      "explanation": "'beside the point'는 '그건 논점이 아니야'라는 뜻으로 상대방이 엉뚱한 이야기를 꺼낼 때 쓰는 표현입니다. 'none of your business'는 '네가 상관할 일이 아니다', 'out of the question'은 '절대 불가능하다', 'not my problem'은 '내 알 바 아니다'라는 전혀 다른 뜻입니다."
+    },
+    {
+      "id": 10,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "I owe you one",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "Thanks so much for picking me up from the airport."
+        },
+        {
+          "speaker": "B",
+          "line": "No problem, anytime."
+        },
+        {
+          "speaker": "A",
+          "line": "Seriously, ______."
+        }
+      ],
+      "question": "마지막 대사의 빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. I owe you one",
+        "B. I'll take a rain check",
+        "C. You're pulling my leg",
+        "D. I'll keep you posted"
+      ],
+      "answer": "A",
+      "explanation": "'I owe you one'은 '신세 졌다', 즉 나중에 갚아야 할 빚을 졌다는 뜻으로 도움을 받았을 때 쓰는 표현입니다. 'take a rain check'는 '다음 기회로 미루자', 'pulling my leg'는 '농담하지 마', 'keep you posted'는 '계속 소식 전할게'라는 전혀 다른 의미입니다."
+    }
+  ]
+}
