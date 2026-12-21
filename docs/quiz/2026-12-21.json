@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T22:35:29.791070+00:00",
+  "personal_sources": [
+    "Columbarium IV",
+    "Roulé-Lavé",
+    "Déambulatoire"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Columbarium IV",
+      "expression_key": null,
+      "sentence": "These are realistic fake pigeon decoys, made in various materials and poses, that hunters place in fields to simulate a flock of pigeons feeding, in order to ______ real pigeons in.",
+      "dialogue": null,
+      "question": "빈칸에 가장 알맞은 단어를 고르세요.",
+      "options": [
+        "A. lure",
+        "B. attract",
+        "C. seduce",
+        "D. tempt"
+      ],
+      "answer": "A",
+      "explanation": "'lure'는 속임수나 미끼를 이용해 끌어들인다는 뜻으로, 사냥 데코이(decoy)의 기만적 속성과 정확히 맞아떨어집니다. 'attract'는 단순히 끌어당긴다는 의미라 미끼의 기만성을 담지 못해 이 문맥에서는 약합니다. 작가노트에서 유인·함정·포획의 뉘앙스를 강조할 때 'lure'를 적극적으로 쓰면 효과적입니다."
+    },
+    {
+      "id": 2,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Déambulatoire",
+      "expression_key": null,
+      "sentence": "These 'remains,' ______ in the eyes of the locals, were highlighted and made visible by being placed on geometric pedestals I built myself.",
+      "dialogue": null,
+      "question": "빈칸에 가장 알맞은 단어를 고르세요.",
+      "options": [
+        "A. mundane",
+        "B. monumental",
+        "C. pristine",
+        "D. arbitrary"
+      ],
+      "answer": "A",
+      "explanation": "'mundane'은 '평범하고 일상적인'이라는 뜻으로, 하찮아 보이던 사물이 좌대 위에서 돋보이게 되는 대비를 만들어줍니다. 'monumental'은 오히려 웅장함을 뜻해 문맥과 반대되는 의미가 됩니다. 평범한 사물의 격상을 설명할 때 'mundane'은 전시 텍스트에서 매우 유용한 단어입니다."
+    },
+    {
+      "id": 3,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Roulé-Lavé",
+      "expression_key": null,
+      "sentence": "The artist ______ up rivers in search of the source of the water—and thus the origin of the shape of the stones he collects.",
+      "dialogue": null,
+      "question": "지각동사 구문으로 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. is seen going",
+        "B. is seen go",
+        "C. is seen to going",
+        "D. is being see going"
+      ],
+      "answer": "A",
+      "explanation": "지각동사(see)의 수동태에서는 'be seen + to부정사' 또는 'be seen + -ing'(진행 중인 동작 강조) 형태가 가능하며, 여기서는 강이나 여정을 따라가는 지속적 행위를 묘사하므로 'is seen going'이 가장 자연스럽습니다. 'is seen go'는 원형부정사로 수동태에서 불가능한 형태입니다. 전시 서문처럼 영상/퍼포먼스 작업을 묘사할 때 이 구문이 자주 쓰입니다."
+    },
+    {
+      "id": 4,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Roulé-Lavé",
+      "expression_key": null,
+      "sentence": "Won Jy's works are often ______ subtle humor, allowing complex issues to be expressed through light and poetic forms.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 전치사 결합을 고르세요.",
+      "options": [
+        "A. tinged with",
+        "B. tinged by",
+        "C. tinged of",
+        "D. tinged in"
+      ],
+      "answer": "A",
+      "explanation": "'tinged with'는 '~한 기운이 살짝 섞인'이라는 관용 표현으로 추상적 색채나 분위기를 묘사할 때 쓰입니다. 'tinged by'는 원인/행위자를 나타낼 때 쓰이는 경향이 있어 이 문맥에는 어색합니다. 작가 설명문에서 작품의 정서적 톤을 설명할 때 'tinged with humor/irony/melancholy' 형태로 활용하면 좋습니다."
+    },
+    {
+      "id": 5,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "In a statement announcing his death, Egypt's culture ministry described Mounir as a unique artist whose music had ______ across generations.",
+      "dialogue": null,
+      "question": "빈칸에 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. resonated",
+        "B. echoed",
+        "C. reverberated",
+        "D. vibrated"
+      ],
+      "answer": "A",
+      "explanation": "'resonate across generations'는 '세대를 넘어 깊은 울림을 주다'라는 뜻의 관용적 collocation입니다. 'echo'나 'reverberate'도 소리와 관련되지만 '세대에 걸쳐 영향을 미치다'라는 의미로는 'resonate'가 가장 자연스럽고 흔히 쓰입니다. 'vibrate'는 물리적 진동을 의미해 이 문맥에 맞지 않습니다."
+    },
+    {
+      "id": 6,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "The Egyptian singer Mohamed Mounir, whose ______ voice and fusion of Nubian melodies with contemporary music made him one of the Arab world's most influential performers, died on Monday aged 72.",
+      "dialogue": null,
+      "question": "빈칸에 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. distinctive",
+        "B. distinct",
+        "C. distinguished",
+        "D. distinguishing"
+      ],
+      "answer": "A",
+      "explanation": "'distinctive'는 '특유의, 독특하게 알아볼 수 있는'이라는 뜻으로 목소리의 고유한 특징을 묘사하는 데 적합합니다. 'distinguished'는 '저명한'이라는 뜻으로 사람을 수식할 때 쓰이지 목소리를 수식하기엔 어색합니다. 'distinct'는 단순히 '별개의, 구분되는'이라는 뜻이라 뉘앙스가 약합니다."
+    },
+    {
+      "id": 7,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "You ______ bought extra resin—we still have three unopened bottles from last year.",
+      "dialogue": null,
+      "question": "문맥상 가장 적절한 조동사 표현을 고르세요.",
+      "options": [
+        "A. needn't have",
+        "B. shouldn't have",
+        "C. mustn't have",
+        "D. couldn't have"
+      ],
+      "answer": "A",
+      "explanation": "'needn't have + p.p.'는 '~할 필요가 없었는데 (이미) 했다'는 뜻으로, 이미 레진이 남아있어 추가 구매가 불필요했음을 나타냅니다. 'shouldn't have'는 '하지 말았어야 했는데 했다'는 후회·비판의 뉘앙스로, 단순히 불필요했던 상황과는 다릅니다. 두 표현의 차이를 구분하는 것이 중요합니다."
+    },
+    {
+      "id": 8,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "The gallery walls ______ before the opening because the paint had cracked overnight.",
+      "dialogue": null,
+      "question": "빈칸에 가장 적절한 동사 형태를 고르세요.",
+      "options": [
+        "A. were repainted",
+        "B. had repainted",
+        "C. repainted",
+        "D. have repainted"
+      ],
+      "answer": "A",
+      "explanation": "벽(walls)은 페인트칠을 '당하는' 대상이므로 수동태 'were repainted'가 맞습니다. 'had repainted'나 'have repainted'는 능동태로, 벽이 스스로 페인트칠을 한다는 뜻이 되어 논리적으로 맞지 않습니다. 행위자를 밝히지 않고 결과를 강조할 때 수동태가 전시 설명문에서도 자주 쓰입니다."
+    },
+    {
+      "id": 9,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "I'm running on empty",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "You look exhausted. Didn't you sleep at all?"
+        },
+        {
+          "speaker": "B",
+          "line": "No, I was up all night packing for the move."
+        },
+        {
+          "speaker": "A",
+          "line": "Do you want some coffee before we start?"
+        },
+        {
+          "speaker": "B",
+          "line": "Please... I'm ______."
+        }
+      ],
+      "question": "마지막 대사의 빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. running on empty",
+        "B. over the moon",
+        "C. under the weather",
+        "D. on cloud nine"
+      ],
+      "answer": "A",
+      "explanation": "'running on empty'는 '기운이 하나도 없다, 완전히 지쳤다'는 뜻으로 밤새 짐을 싸서 탈진한 상황에 정확히 맞습니다. 'over the moon'과 'on cloud nine'은 둘 다 '매우 기쁘다'는 뜻이고, 'under the weather'는 '몸이 좀 안 좋다(감기 기운)'는 뜻이라 이 문맥의 극도의 피로감과는 다릅니다."
+    },
+    {
+      "id": 10,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "that's the least of my worries",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "Your flight got cancelled and you still haven't packed!"
+        },
+        {
+          "speaker": "B",
+          "line": "I know, I also can't find my passport."
+        },
+        {
+          "speaker": "A",
+          "line": "Aren't you stressed about missing the connecting flight?"
+        },
+        {
+          "speaker": "B",
+          "line": "That's ______."
+        }
+      ],
+      "question": "마지막 대사의 빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. the least of my worries",
+        "B. none of my business",
+        "C. not my cup of tea",
+        "D. out of the question"
+      ],
+      "answer": "A",
+      "explanation": "'the least of my worries'는 '그건 걱정 축에도 안 든다'는 뜻으로, 여권을 잃어버린 더 큰 문제 앞에서 비행기를 놓치는 건 사소하다는 의미입니다. 'none of my business'는 '내 알 바 아니다', 'not my cup of tea'는 '내 취향이 아니다', 'out of the question'은 '절대 불가능하다'는 뜻이라 이 상황과 맞지 않습니다."
+    }
+  ]
+}
