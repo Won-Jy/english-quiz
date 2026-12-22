@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T20:50:52.112587+00:00",
+  "personal_sources": [
+    "Grotto",
+    "Flâner passer ou habiter",
+    "Residency at Maison Daura I"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Grotto",
+      "expression_key": null,
+      "sentence": "Over the course of the exhibition, I invited other artists to perform there on four separate occasions, continually ______ the exhibition, the pool, and the basement space.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. reactivating",
+        "B. renovating",
+        "C. reactivity",
+        "D. reacting"
+      ],
+      "answer": "A",
+      "explanation": "'reactivating'은 '(의미나 에너지를) 다시 활성화하다'는 뜻으로, 퍼포먼스가 공간에 생기를 불어넣는 과정을 묘사하기에 적절합니다. 'renovating'은 '보수/개조하다'라는 전혀 다른 의미라 문맥에 맞지 않습니다. 전시 서문에서 공간의 '재활성화'를 표현할 때 매우 유용한 단어이니 익혀두세요."
+    },
+    {
+      "id": 2,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Residency at Maison Daura I",
+      "expression_key": null,
+      "sentence": "The village, perched halfway up a gorge, was often ______ in the damp autumn clouds that give the area its distinctive landscape.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. shrouded",
+        "B. shattered",
+        "C. sheltered",
+        "D. showcased"
+      ],
+      "answer": "A",
+      "explanation": "'shrouded in clouds'는 '구름에 뒤덮인/감싸인'이라는 시적인 표현으로, 안개 낀 풍경 묘사에 자주 쓰입니다. 'sheltered'는 '보호받는'이라는 뜻이라 구름이 마을을 덮는 상황과는 어울리지 않습니다. 레지던시나 풍경 묘사 글에서 분위기를 살릴 때 'shrouded in'을 적극 활용해보세요."
+    },
+    {
+      "id": 3,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Grotto",
+      "expression_key": null,
+      "sentence": "By 2022, as the sculptural installation ______ completion, the building's demolition was postponed to 2023.",
+      "dialogue": null,
+      "question": "문법적으로 가장 적절한 동사 형태를 고르세요.",
+      "options": [
+        "A. was nearing",
+        "B. neared",
+        "C. has neared",
+        "D. had near"
+      ],
+      "answer": "A",
+      "explanation": "'as' 절에서 배경이 되는 진행 중인 상황을 나타낼 때는 과거진행형 'was nearing'이 자연스럽습니다. 단순과거 'neared'는 완료된 하나의 사건처럼 들려 뒤이은 'was postponed'와 시간적 흐름이 어색해집니다. 작업 진행 경과와 특정 사건을 함께 서술할 때 과거진행형을 활용하면 전시 서사가 더 입체적으로 읽힙니다."
+    },
+    {
+      "id": 4,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Flâner passer ou habiter",
+      "expression_key": null,
+      "sentence": "I also integrated materials collected from the riverbed into concrete, ______ sculptures that evoke hostile architectural structures.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 형태를 고르세요.",
+      "options": [
+        "A. creating",
+        "B. created",
+        "C. to create",
+        "D. creates"
+      ],
+      "answer": "A",
+      "explanation": "현재분사 'creating'은 앞 문장의 결과나 동반 행위를 자연스럽게 덧붙이는 분사구문으로, 작가 노트에서 작업 과정과 결과를 한 문장에 연결할 때 자주 쓰입니다. 'created'는 과거분사라 수동의 의미가 되어 '만들어진'이라는 뜻이 되어버려 문맥과 어긋납니다. 이런 분사구문은 전시 서문에서 문장을 길고 유려하게 이어갈 때 매우 유용합니다."
+    },
+    {
+      "id": 5,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "A white ______ has developed on the walls of the Sistine Chapel across from the Michelangelo fresco The Last Judgment.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. patina",
+        "B. patio",
+        "C. patent",
+        "D. pattern"
+      ],
+      "answer": "A",
+      "explanation": "'patina'는 오래된 표면에 생기는 얇은 막이나 광택을 뜻하며, 미술/보존 관련 글에서 자주 등장하는 전문 용어입니다. 'pattern'은 단순히 '무늬'를 뜻해 표면에 생긴 화학적 막을 설명하기엔 부족합니다. 소재의 표면 변화나 시간성을 다루는 작가노트에서 'patina'는 매우 유용한 단어입니다."
+    },
+    {
+      "id": 6,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "There are some things I expect to see ______ through the air above a hockey rink—a slapped puck, a lobbed beer, a knocked free tooth—but a book by Kierkegaard was not one of them.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. soaring",
+        "B. scoring",
+        "C. soothing",
+        "D. scouring"
+      ],
+      "answer": "A",
+      "explanation": "'soaring through the air'는 '공중을 가로질러 치솟다/날아가다'는 뜻으로, 하키 링크 위로 물건들이 날아다니는 상황을 생생하게 묘사합니다. 'scoring'은 득점한다는 뜻이라 문맥상 명사구 목록과 어울리지 않습니다. 이 단어는 움직임이나 궤적을 묘사할 때 시각예술 글에서도 자주 응용할 수 있습니다."
+    },
+    {
+      "id": 7,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "The residency involved collecting stones, washing them, and ______ them by size.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 형태를 고르세요. (병렬구조에 유의)",
+      "options": [
+        "A. sorting",
+        "B. sort",
+        "C. to sort",
+        "D. sorted"
+      ],
+      "answer": "A",
+      "explanation": "목록을 나열할 때는 앞선 동명사 형태(collecting, washing)와 문법적으로 일치해야 하므로 'sorting'이 정답입니다. 'sort'나 'to sort'를 쓰면 병렬구조가 깨져 문장이 어색해집니다. 작업 과정을 나열하는 글에서는 항상 동일한 동사 형태를 유지하는 습관을 들이면 좋습니다."
+    },
+    {
+      "id": 8,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "The curator said that she ______ the studio the following week.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 형태를 고르세요. (간접화법의 시제 일치)",
+      "options": [
+        "A. would visit",
+        "B. will visit",
+        "C. visits",
+        "D. had visited"
+      ],
+      "answer": "A",
+      "explanation": "직접화법 'I will visit'를 간접화법으로 바꾸면 주절 동사가 과거(said)이므로 'will'은 'would'로 시제 일치(backshift)가 일어납니다. 'will visit'을 그대로 쓰면 주절의 과거 시제와 어울리지 않아 문법적으로 틀립니다. 전시 리뷰나 인터뷰 인용을 보고할 때 이 규칙을 지키면 훨씬 자연스러운 글이 됩니다."
+    },
+    {
+      "id": 9,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "it doesn't add up",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "My flatmate said she paid the electricity bill last week."
+        },
+        {
+          "speaker": "B",
+          "line": "But the company just called saying it's overdue."
+        },
+        {
+          "speaker": "A",
+          "line": "She also said she mailed the check on Monday, but there's no stamp on it."
+        },
+        {
+          "speaker": "B",
+          "line": "Hmm, that really doesn't ______."
+        }
+      ],
+      "question": "대화의 맥락에 맞는 표현을 고르세요.",
+      "options": [
+        "A. add up",
+        "B. sit well with me",
+        "C. ring a bell",
+        "D. hold water"
+      ],
+      "answer": "A",
+      "explanation": "'it doesn't add up'은 '앞뒤가 안 맞는다'는 뜻으로, 룸메이트의 말에 모순이 있는 상황에 정확히 들어맞습니다. 'hold water'도 '논리가 성립하다'는 뜻으로 비슷해 보이지만 주로 주장이나 변명의 타당성을 평가할 때 쓰여 약간 결이 다릅니다. 'ring a bell'은 '들어본 적 있다/기억나다', 'sit well with me'는 '마음이 좀 불편하다'는 뜻으로 이 상황과는 맞지 않습니다."
+    },
+    {
+      "id": 10,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "that doesn't sit well with me",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "I think we should just tell the landlord we broke the vase by accident."
+        },
+        {
+          "speaker": "B",
+          "line": "But we broke it on purpose during the party."
+        },
+        {
+          "speaker": "A",
+          "line": "Well, lying is easier than paying for it."
+        },
+        {
+          "speaker": "B",
+          "line": "I don't know, that just doesn't ______."
+        }
+      ],
+      "question": "대화의 맥락에 맞는 표현을 고르세요.",
+      "options": [
+        "A. sit well with me",
+        "B. ring a bell",
+        "C. add up",
+        "D. do the trick"
+      ],
+      "answer": "A",
+      "explanation": "'that doesn't sit well with me'는 '그건 좀 마음에 걸린다'는 뜻으로, 거짓말을 하자는 제안이 윤리적으로 불편하게 느껴지는 상황에 딱 맞습니다. 'add up'은 논리적 모순을 지적할 때 쓰는 표현이라 여기서는 어색합니다. 'ring a bell'은 '기억이 나다', 'do the trick'은 '효과가 있다/문제를 해결하다'라는 뜻으로 이 맥락과는 관련이 없습니다."
+    }
+  ]
+}
