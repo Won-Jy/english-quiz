@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T20:39:43.991940+00:00",
+  "personal_sources": [
+    "About Warding",
+    "Esquisse sur la colombophobie",
+    "Untitled (Bauxite)"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "About Warding",
+      "expression_key": null,
+      "sentence": "Kalmar's prison — an island fortress at the exact center of the city — alongside the Hôtel-Dieu in Paris, another site where care and confinement have historically ______.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. overlapped",
+        "B. diverged",
+        "C. separated",
+        "D. clashed"
+      ],
+      "answer": "A",
+      "explanation": "두 공간(감옥과 오텔디외)이 역사적으로 '겹쳐왔다'는 의미이므로 overlapped가 정확합니다. diverged나 separated는 반대 의미, clashed는 충돌의 뉘앙스가 강해 돌봄과 감금의 공존이라는 작가 의도와 맞지 않습니다. 작가 노트에서 두 개념이 구조적으로 포개지는 지점을 설명할 때 유용한 표현입니다."
+    },
+    {
+      "id": 2,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "About Warding",
+      "expression_key": null,
+      "sentence": "objects that carry the same administrative and architectural ______ of protection and exclusion, wherever they are found.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. logic",
+        "B. rhythm",
+        "C. pattern",
+        "D. order"
+      ],
+      "answer": "A",
+      "explanation": "logic은 보호와 배제를 작동시키는 체계적 사고방식을 가리키는 단어로, 행정적·건축적 '논리'를 설명하는 데 정확합니다. pattern이나 rhythm은 반복되는 형태를 암시할 뿐 제도적 작동 원리를 표현하지 못합니다. 전시 서문에서 제도 비판적 개념을 다룰 때 logic은 핵심 어휘입니다."
+    },
+    {
+      "id": 3,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "About Warding",
+      "expression_key": null,
+      "sentence": "Tracing this line between \"us\" and \"them,\" I turned to ______ region's granite: boulders once cleared from farmland by hand, piled into dry-stone walls...",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 자연스러운 관사를 고르세요.",
+      "options": [
+        "A. the",
+        "B. a",
+        "C. (no article)",
+        "D. this"
+      ],
+      "answer": "A",
+      "explanation": "앞서 Kalmar라는 특정 지역이 이미 언급되었으므로 정관사 the가 맞습니다. a는 불특정 지역을 가리켜 의미가 어긋나고, 무관사는 고유성을 잃게 하며, this는 지시사로서 과도하게 구어적입니다. 작가 노트에서 앞서 언급한 장소를 다시 가리킬 때는 the가 기본입니다."
+    },
+    {
+      "id": 4,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "About Warding",
+      "expression_key": null,
+      "sentence": "______ my established vocabulary in concrete rubble and Pukeberg's glassblowing tradition, I translated these findings into sculptures combining stone, cast and blown glass, clay, silicone, and plaster.",
+      "dialogue": null,
+      "question": "작가 진술문에서 가장 자연스럽고 간결한 구문을 고르세요.",
+      "options": [
+        "A. Working between",
+        "B. Having worked between",
+        "C. I work between",
+        "D. While I worked between"
+      ],
+      "answer": "A",
+      "explanation": "현재분사구 Working between은 작업 과정과 결과가 동시적으로 진행되었음을 간결하게 보여주는 표현으로 작가 진술문에 가장 적합합니다. Having worked between은 그 과정이 이미 끝난 뒤 결과가 나온 것처럼 시제를 분리시켜 의미가 달라지고, While I worked between은 문법적으로는 가능하나 장황합니다. 전시 서문처럼 압축적 문체가 필요한 글에서는 분사구문이 선호됩니다."
+    },
+    {
+      "id": 5,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "On California's wild coast, a free-spirited ______ greets old age with Persian poetry and improvised piano.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. nonagenarian",
+        "B. centenarian",
+        "C. octogenarian",
+        "D. septuagenarian"
+      ],
+      "answer": "A",
+      "explanation": "nonagenarian은 90대의 사람을 뜻하며 기사 맥락상 노년을 맞이한 인물을 정확히 묘사합니다. centenarian은 100대, octogenarian은 80대, septuagenarian은 70대를 가리켜 나이대가 어긋납니다. 이런 접미사(-genarian) 패턴을 알아두면 연령을 정밀하게 표현할 수 있습니다."
+    },
+    {
+      "id": 6,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "...making more than 4,400 Somali immigrants who were admitted as refugees ______ to deportation.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. subject",
+        "B. susceptible",
+        "C. prone",
+        "D. vulnerable"
+      ],
+      "answer": "A",
+      "explanation": "'subject to'는 법적·제도적으로 어떤 조치의 대상이 된다는 뜻의 고정 표현으로 이 문맥에 정확히 맞습니다. susceptible이나 prone은 주로 질병이나 경향성에 쓰이고, vulnerable은 보호가 필요한 취약성을 뜻해 법적 대상이라는 의미를 전달하지 못합니다. 뉴스 기사에서 제도적 조치를 설명할 때 자주 쓰이는 구문이니 익혀두면 좋습니다."
+    },
+    {
+      "id": 7,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "It is essential that the artist ______ full control over the installation details before the opening.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 동사 형태를 고르세요.",
+      "options": [
+        "A. have",
+        "B. has",
+        "C. had",
+        "D. will have"
+      ],
+      "answer": "A",
+      "explanation": "It is essential that 뒤에는 인칭·시제에 상관없이 동사원형을 쓰는 가정법(subjunctive)이 와야 하므로 have가 맞습니다. has는 일반 현재시제 일치를 따른 오류이며, had나 will have는 가정법 구조와 맞지 않습니다. 보조금 신청서처럼 요구사항을 서술할 때 이 구조가 자주 등장합니다."
+    },
+    {
+      "id": 8,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "The curator said, \"I will send the exhibition catalogue next week.\" → The curator said that she ______ the exhibition catalogue the following week.",
+      "dialogue": null,
+      "question": "간접화법으로 바꿀 때 빈칸에 들어갈 가장 적절한 표현을 고르세요.",
+      "options": [
+        "A. would send",
+        "B. will send",
+        "C. sends",
+        "D. had sent"
+      ],
+      "answer": "A",
+      "explanation": "전달동사 said가 과거이므로 will은 would로 시제 일치(backshift)되어야 합니다. will send는 직접화법 그대로 남아 시제가 어긋나고, sends는 단순현재로 의미가 바뀌며, had sent는 완료 이전 시점을 뜻해 맥락과 맞지 않습니다. 전시 관련 이메일이나 보고서에서 타인의 발언을 인용할 때 자주 필요한 규칙입니다."
+    },
+    {
+      "id": 9,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "I lost track of time",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "Where have you been? I've been waiting for forty minutes!"
+        },
+        {
+          "speaker": "B",
+          "line": "Sorry! I was reading a book at the cafe."
+        },
+        {
+          "speaker": "A",
+          "line": "You could have texted me at least."
+        },
+        {
+          "speaker": "B",
+          "line": "I know, I totally ______."
+        }
+      ],
+      "question": "마지막 대사의 빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. lost track of time",
+        "B. ran out of time",
+        "C. killed some time",
+        "D. had time to kill"
+      ],
+      "answer": "A",
+      "explanation": "책에 몰입해서 시간 가는 줄 몰랐다는 상황이므로 lost track of time이 정답입니다. ran out of time은 시간이 부족해졌다는 뜻, killed some time은 심심풀이로 시간을 보냈다는 뜻, had time to kill은 남는 시간이 있었다는 뜻으로 상황과 맞지 않습니다."
+    },
+    {
+      "id": 10,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "that's a relief",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "I just found my wallet, it was in my coat pocket all along."
+        },
+        {
+          "speaker": "B",
+          "line": "Oh good, ______!"
+        }
+      ],
+      "question": "마지막 대사의 빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. that's a relief",
+        "B. that's a shame",
+        "C. that's a pity",
+        "D. that's the last straw"
+      ],
+      "answer": "A",
+      "explanation": "지갑을 잃어버린 줄 알았다가 찾았다는 상황이므로 '다행이다'를 뜻하는 that's a relief가 정답입니다. that's a shame과 that's a pity는 안타까움을 표현할 때 쓰이고, that's the last straw는 참을성이 바닥났을 때 쓰는 표현이라 맥락과 맞지 않습니다."
+    }
+  ]
+}
