@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T20:38:40.793191+00:00",
+  "personal_sources": [
+    "Figure de pigeon",
+    "Untitled (Bauxite)",
+    "Columbarium IV"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Columbarium IV",
+      "expression_key": null,
+      "sentence": "These are realistic fake pigeon ______, made in various materials and poses, that hunters place in fields to simulate a flock of pigeons feeding, in order to lure real pigeons in.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. decoys",
+        "B. bait",
+        "C. lures",
+        "D. dummies"
+      ],
+      "answer": "A",
+      "explanation": "'decoy'는 실물처럼 만들어 유인하는 가짜 미끼(모형)를 뜻하며 사냥용 모형 비둘기를 지칭하는 정확한 단어입니다. 'bait'는 보통 먹이 형태의 미끼를, 'dummy'는 단순한 모형을 뜻해 맥락상 어색합니다. 작업 설명에서 '모형-실체' 관계를 다룰 때 'decoy'는 매우 유용한 개념어입니다."
+    },
+    {
+      "id": 2,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Columbarium IV",
+      "expression_key": null,
+      "sentence": "Hunters place these decoys in fields to simulate a flock of pigeons feeding, in order to ______ real pigeons in.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. lure",
+        "B. seduce",
+        "C. attract",
+        "D. tempt"
+      ],
+      "answer": "A",
+      "explanation": "'lure...in'은 기만적으로 끌어들인다는 의미의 관용 표현으로 사냥 맥락에 정확히 맞습니다. 'attract'는 단순히 끌어당긴다는 중립적 의미라 속임수의 뉘앙스가 빠지고, 'seduce'나 'tempt'는 사람의 감정적 유혹에 더 어울려 동물 사냥 맥락에는 어색합니다. 작품에서 '유인/속임'이라는 주제를 다룰 때 'lure'는 핵심 어휘로 기억해두면 좋습니다."
+    },
+    {
+      "id": 3,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Figure de pigeon",
+      "expression_key": null,
+      "sentence": "The first pigeon I gave a burial to was wrapped in a baby bath towel, ______ by the Shroud of Turin, in place of a white cloth, and buried in soil.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 자연스러운 분사구문 형태를 고르세요.",
+      "options": [
+        "A. inspired",
+        "B. inspiring",
+        "C. which inspired",
+        "D. having been inspiring"
+      ],
+      "answer": "A",
+      "explanation": "이 문장은 수동의 의미(토리노 수의에 의해 영감을 받은)를 가지므로 과거분사 'inspired'가 맞습니다. 'inspiring'은 능동의 의미가 되어 '영감을 주는'이 되어버려 주체가 반대로 해석됩니다. 작가노트에서 재료나 선택의 배경을 설명할 때 'inspired by~' 분사구문은 문장을 간결하게 만들어주는 유용한 구조입니다."
+    },
+    {
+      "id": 4,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Columbarium IV",
+      "expression_key": null,
+      "sentence": "I took an appelant pigeon sold cheaply at Decathlon, ______ it into two parts — a lid and a base — and reproduced it in clear resin.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 동사 형태를 고르세요.",
+      "options": [
+        "A. split",
+        "B. splitting",
+        "C. spliced",
+        "D. splits"
+      ],
+      "answer": "A",
+      "explanation": "'took... split... reproduced'는 모두 과거시제 동사로 병렬구조를 이루어야 하므로 'split'(과거형, 원형과 동일)이 정답입니다. 'splitting'은 분사형으로 동사 병렬 구조를 깨뜨리고, 'splices'는 다른 의미(잇다)의 단어라 부적절합니다. 제작 과정을 서술할 때 동사 시제를 일관되게 병렬로 맞추는 연습은 작가노트의 명료성을 크게 높여줍니다."
+    },
+    {
+      "id": 5,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "Many of the ______ pieces were seized from the Metropolitan Museum of Art after investigations by the D.A.'s Antiquities Trafficking Unit.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. looted",
+        "B. loaned",
+        "C. donated",
+        "D. displayed"
+      ],
+      "answer": "A",
+      "explanation": "기사 전체 맥락(반환된 도난 문화재, 불법 거래 수사)을 볼 때 'looted'(약탈된)가 정확한 단어입니다. 'loaned'나 'donated'는 합법적 이전을 뜻해 압수(seized)와 모순되므로 적절하지 않습니다."
+    },
+    {
+      "id": 6,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "US district Judge Myong Joun in Boston ______ the move until 8 January while he considers a legal challenge.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. halted",
+        "B. paused",
+        "C. postponed",
+        "D. delayed"
+      ],
+      "answer": "A",
+      "explanation": "법률 기사에서 법원이 행정조치를 '일시 중단시키다'라는 의미로 자주 쓰이는 정식 표현은 'halted'입니다. 'paused'는 구어체적이고 공식 법률 문서체로는 다소 약하며, 'postponed'와 'delayed'는 날짜를 미루는 의미가 강해 사법적 '정지' 뉘앙스와는 차이가 있습니다."
+    },
+    {
+      "id": 7,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "Her work explores ______ memory and loss through found objects.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 관사를 고르세요.",
+      "options": [
+        "A. (no article)",
+        "B. the",
+        "C. a",
+        "D. an"
+      ],
+      "answer": "A",
+      "explanation": "'memory'와 'loss'가 일반적이고 추상적인 개념으로 쓰일 때는 관사 없이 사용하는 것이 자연스럽습니다. 'the'를 붙이면 특정한 기억/상실을 가리키게 되어 일반론적 진술과 맞지 않습니다. 전시 서문이나 작가노트에서 추상명사를 일반화할 때는 무관사가 기본값임을 기억하세요."
+    },
+    {
+      "id": 8,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "The curator said that the exhibition ______ open the following month.",
+      "dialogue": null,
+      "question": "직접화법 'The exhibition will open next month.'를 간접화법으로 바꿀 때 빈칸에 알맞은 조동사를 고르세요.",
+      "options": [
+        "A. would",
+        "B. will",
+        "C. had",
+        "D. has"
+      ],
+      "answer": "A",
+      "explanation": "전달동사(said)가 과거시제이므로 시제 일치 규칙에 따라 'will'은 'would'로 백시프트되어야 합니다. 'will'을 그대로 두면 전달 시점과 시제가 맞지 않고, 'had'나 'has'는 조동사 의미가 전혀 달라 미래 계획을 나타낼 수 없습니다."
+    },
+    {
+      "id": 9,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "let's play devil's advocate",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "I'm thinking of selling my car and biking everywhere."
+        },
+        {
+          "speaker": "B",
+          "line": "Interesting... but let me push back a little."
+        },
+        {
+          "speaker": "A",
+          "line": "Go ahead, I want to hear the downside."
+        },
+        {
+          "speaker": "B",
+          "line": "Okay, ______ — what if it rains every day this winter?"
+        }
+      ],
+      "question": "마지막 대사의 빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. let's play devil's advocate",
+        "B. let's cut to the chase",
+        "C. let's call it a day",
+        "D. let's see eye to eye"
+      ],
+      "answer": "A",
+      "explanation": "일부러 반대 입장을 취해 문제점을 짚어보겠다는 맥락이므로 'let's play devil's advocate'가 정답입니다. 'cut to the chase'는 '본론만 말하자', 'call it a day'는 '그만하자/끝내자', 'see eye to eye'는 '의견이 일치하다'라는 뜻으로 모두 이 상황과 맞지 않습니다."
+    },
+    {
+      "id": 10,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "I'm dragging today",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "You look exhausted. Didn't sleep well?"
+        },
+        {
+          "speaker": "B",
+          "line": "Barely. I feel like I'm moving in slow motion."
+        },
+        {
+          "speaker": "A",
+          "line": "Same, I could really use more coffee."
+        },
+        {
+          "speaker": "B",
+          "line": "Honestly, ______."
+        }
+      ],
+      "question": "마지막 대사의 빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. I'm dragging today",
+        "B. I'm on cloud nine",
+        "C. I'm firing on all cylinders",
+        "D. I'm back on my feet"
+      ],
+      "answer": "A",
+      "explanation": "잠을 못 자서 몸이 축 처진다는 상황이므로 'I'm dragging today'가 정답입니다. 'on cloud nine'은 '매우 행복하다', 'firing on all cylinders'는 '컨디션이 최상이다', 'back on my feet'은 '회복해서 다시 일어서다'라는 뜻으로 모두 반대되거나 맞지 않는 의미입니다."
+    }
+  ]
+}
