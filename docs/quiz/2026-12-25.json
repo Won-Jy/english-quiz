@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T20:32:05.300892+00:00",
+  "personal_sources": [
+    "Baignade",
+    "Columbarium VI",
+    "Flâner passer ou habiter"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Columbarium VI",
+      "expression_key": null,
+      "sentence": "This work was ______ as part of the solo exhibition Roulé-Lavé (2025) at CACN – Centre d'Art Contemporain de Nîmes.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. conceived",
+        "B. invented",
+        "C. founded",
+        "D. constructed"
+      ],
+      "answer": "A",
+      "explanation": "'conceived'는 작품의 개념적 기원이나 구상을 설명할 때 쓰는 적절한 단어입니다. 'invented'는 발명품, 'founded'는 기관 설립, 'constructed'는 물리적 조립에 어울려 문맥상 부자연스럽습니다. 작가노트에서 전시의 개념적 출발점을 말할 때 'conceived as part of' 표현을 적극 활용해보세요."
+    },
+    {
+      "id": 2,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Columbarium VI",
+      "expression_key": null,
+      "sentence": "I reproduced them identically, multiple times, as clear resin nuggets — a form ______ of Claude Viallat's.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. reminiscent",
+        "B. similar",
+        "C. identical",
+        "D. comparable"
+      ],
+      "answer": "A",
+      "explanation": "'reminiscent of'는 '~을 연상시키는'이라는 뜻의 고정 전치사 구문입니다. 'similar'는 'similar to'로 써야 하므로 'similar of'는 문법적으로 틀립니다. 다른 작가의 작업과의 시각적 연관성을 언급할 때 'reminiscent of [artist's name]' 형태로 자주 활용할 수 있습니다."
+    },
+    {
+      "id": 3,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Columbarium VI",
+      "expression_key": null,
+      "sentence": "I found a pigeon in an abandoned home; its decomposition ______ already progressed considerably, leaving it dried out with little more than a bare skeleton of quills remaining.",
+      "dialogue": null,
+      "question": "문맥상 올바른 시제를 고르세요.",
+      "options": [
+        "A. had",
+        "B. has",
+        "C. was",
+        "D. did"
+      ],
+      "answer": "A",
+      "explanation": "비둘기를 발견한 시점(과거)보다 부패가 더 앞서 이미 진행되어 있었음을 나타내야 하므로 과거완료 'had progressed'가 맞습니다. 단순과거 'was'는 두 사건의 시간적 선후관계를 드러내지 못해 어색합니다. 작품 설명에서 발견 이전에 일어난 상태 변화를 묘사할 때 과거완료를 쓰면 시간의 층위가 더 명확해집니다."
+    },
+    {
+      "id": 4,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Flâner passer ou habiter",
+      "expression_key": null,
+      "sentence": "This movement is one that I associate with wandering, passing through, or ______.",
+      "dialogue": null,
+      "question": "병렬 구조상 올바른 형태를 고르세요.",
+      "options": [
+        "A. inhabit",
+        "B. to inhabit",
+        "C. inhabiting",
+        "D. habiting"
+      ],
+      "answer": "C",
+      "explanation": "앞선 두 요소 'wandering'과 'passing through'가 모두 동명사이므로 세 번째 요소도 동명사 'inhabiting'이어야 병렬 구조가 유지됩니다. 'inhabit'이나 'to inhabit'은 형태가 달라 문장의 리듬과 문법적 일관성을 깨뜨립니다. 작가노트에서 여러 동작을 나열할 때는 모두 같은 품사 형태로 통일하는 습관을 들이세요."
+    },
+    {
+      "id": 5,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "As Lily enters her teens, she and her little brother Bodhi ______ their shifting bond and life beyond Colorado's high desert.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. ponder",
+        "B. wonder",
+        "C. consider",
+        "D. ignore"
+      ],
+      "answer": "A",
+      "explanation": "'ponder'는 오랜 시간 깊이 생각한다는 뜻으로 성장과 관계의 변화를 사색하는 맥락에 잘 맞습니다. 'wonder'는 궁금해한다는 뜻이라 단순한 호기심에 가까워 뉘앙스가 다릅니다. 'consider'도 가능하지만 'ponder'보다 사색적 깊이가 덜 느껴집니다."
+    },
+    {
+      "id": 6,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "Many of the ______ pieces were seized from the Metropolitan Museum of Art after investigations by the D.A.'s Antiquities Trafficking Unit.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. looted",
+        "B. borrowed",
+        "C. donated",
+        "D. restored"
+      ],
+      "answer": "A",
+      "explanation": "문맥상 불법 거래 및 압수 수사가 언급되므로 '약탈된'을 뜻하는 'looted'가 정확합니다. 'borrowed'나 'donated'는 합법적 취득을 암시해 문맥과 모순되고, 'restored'는 복원을 뜻해 전혀 다른 의미입니다."
+    },
+    {
+      "id": 7,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "He remembered ______ her at the opening, though he couldn't recall what they had talked about.",
+      "dialogue": null,
+      "question": "문맥상 올바른 형태를 고르세요.",
+      "options": [
+        "A. meeting",
+        "B. to meet",
+        "C. meet",
+        "D. having meet"
+      ],
+      "answer": "A",
+      "explanation": "'remember + 동명사'는 과거에 이미 일어난 일을 기억한다는 뜻이고, 'remember + to부정사'는 앞으로 해야 할 일을 잊지 않고 기억한다는 뜻입니다. 여기서는 오프닝에서 만났던 과거 사실을 회상하는 것이므로 'meeting'이 맞습니다."
+    },
+    {
+      "id": 8,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "The curator said, 'The show will open next Friday.' → The curator said that the show ______ next Friday.",
+      "dialogue": null,
+      "question": "간접화법으로 바꿀 때 올바른 형태를 고르세요.",
+      "options": [
+        "A. would open",
+        "B. will open",
+        "C. opens",
+        "D. had opened"
+      ],
+      "answer": "A",
+      "explanation": "주절 동사가 과거형(said)이므로 인용문 속 미래시제 'will'은 시제일치 규칙에 따라 'would'로 바뀌어야 합니다. 'will open'을 그대로 쓰면 시제가 어긋나고, 'had opened'는 과거완료로 의미가 달라집니다."
+    },
+    {
+      "id": 9,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "I can't make it",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "Are we still on for dinner tonight?"
+        },
+        {
+          "speaker": "B",
+          "line": "Actually, something came up at work."
+        },
+        {
+          "speaker": "A",
+          "line": "Oh no, so you're not coming?"
+        },
+        {
+          "speaker": "B",
+          "line": "Yeah, I ______ tonight, sorry."
+        }
+      ],
+      "question": "빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. can't make it",
+        "B. won't miss it",
+        "C. can't stand it",
+        "D. can't help it"
+      ],
+      "answer": "A",
+      "explanation": "'can't make it'은 약속이나 모임에 못 간다는 뜻으로 여기 상황에 정확히 맞습니다. 'won't miss it'은 반대로 꼭 참석하겠다는 의미이고, 'can't stand it'은 무언가를 참을 수 없다는 뜻, 'can't help it'은 어쩔 수 없이 하게 된다는 뜻이라 전혀 다른 상황에 쓰입니다."
+    },
+    {
+      "id": 10,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "don't take it personally",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "I think your presentation had a few weak points."
+        },
+        {
+          "speaker": "B",
+          "line": "Ouch, that kind of stings."
+        },
+        {
+          "speaker": "A",
+          "line": "I'm just being honest, so please ______."
+        }
+      ],
+      "question": "빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. don't take it personally",
+        "B. no offense",
+        "C. don't mention it",
+        "D. suit yourself"
+      ],
+      "answer": "A",
+      "explanation": "'don't take it personally'는 비판이 개인적인 감정 때문이 아니라는 뜻으로 상대를 다독이는 표현입니다. 'no offense'는 보통 기분 상할 말을 하기 '전에' 미리 붙이는 표현이라 순서가 맞지 않고, 'don't mention it'은 '천만에요(감사 인사 응답)', 'suit yourself'는 '네 맘대로 해'라는 뜻이라 문맥에 맞지 않습니다."
+    }
+  ]
+}
