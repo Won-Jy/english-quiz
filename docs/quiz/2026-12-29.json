@@ -1,83 +1,83 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T00:11:06.343776+00:00",
+  "generated_at": "2026-12-29T21:49:38.617680+00:00",
   "personal_sources": [
-    "Fantôme 3008",
-    "Homeless Drawings",
-    "Collection des contenants en plastique"
+    "Hostis",
+    "Premières pierres II",
+    "Columbarium III"
   ],
   "questions": [
     {
       "id": 1,
       "type": "vocabulary",
       "source": "personal",
-      "work_title": "Fantôme 3008",
+      "work_title": "Hostis",
       "expression_key": null,
-      "sentence": "This virtual space ______ objects and traces symbolizing the various functions the site fulfilled over the centuries.",
+      "sentence": "This neighborhood, a witness to the utopian architecture of the 1960s–70s « Grands Ensembles », is currently marked by ______ and drug trafficking.",
       "dialogue": null,
-      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "question": "빈칸에 가장 알맞은 단어를 고르세요.",
       "options": [
-        "A. intertwines",
-        "B. interferes",
-        "C. intervenes",
-        "D. interrupts"
+        "A. degradation",
+        "B. decoration",
+        "C. declaration",
+        "D. delegation"
       ],
       "answer": "A",
-      "explanation": "원문은 'intertwines'로, 서로 다른 시대의 기능과 오브제들이 '얽혀 짜여있다'는 뜻을 전달합니다. interferes/intervenes/interrupts는 모두 '방해하다, 개입하다'라는 부정적 뉴앙스라 전시 공간을 묘사하는 맥락에 맞지 않습니다. 작가노트에서 여러 요소가 공존하며 얽히는 설치나 공간을 묘사할 때 'intertwine'은 매우 유용한 동사입니다."
+      "explanation": "건물·동네가 '노후화, 황폐화'되었다는 뜻이므로 degradation이 맞습니다. decoration(장식), declaration(선언), delegation(위임)은 문맥상 전혀 어울리지 않습니다. 작가노트에서 공간의 쇠퇴나 사회적 붕괴를 묘사할 때 매우 유용한 단어이니 'urban degradation', 'social degradation' 같은 표현으로 활용해보세요."
     },
     {
       "id": 2,
       "type": "vocabulary",
       "source": "personal",
-      "work_title": "Collection des contenants en plastique",
+      "work_title": "Premières pierres II",
       "expression_key": null,
-      "sentence": "Each student assembled a personal collection of their own and ______ a display to present it freely.",
+      "sentence": "I then applied a rock image onto these \"remains\" using hydrographic printing, immersing each block in water, one by one, in an attempt to ______ the death of this former \"central of the unfortunate.\"",
       "dialogue": null,
-      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "question": "빈칸에 가장 알맞은 단어를 고르세요.",
       "options": [
-        "A. devised",
-        "B. designed",
-        "C. derived",
-        "D. deviated"
+        "A. ritualize",
+        "B. realize",
+        "C. rationalize",
+        "D. revitalize"
       ],
       "answer": "A",
-      "explanation": "'devised'는 '고안하다, 궁리해서 만들다'라는 뜻으로 자유로운 창작 과정을 강조합니다. 'designed'도 의미는 통하지만 더 완성된 디자인을 뜻해 원문의 즉흥적 뉘앙스와는 결이 다릅니다. 전시 구성 방식을 설명할 때 'devise a display/strategy'는 작가 특유의 창의적 과정을 드러내는 표현으로 추천합니다."
+      "explanation": "'의례화하다, 의식으로 만들다'라는 뜻의 ritualize가 맥락에 맞습니다. realize(실현하다/깨닫다), rationalize(합리화하다), revitalize(재활성화하다)는 형태는 비슷하지만 의미가 다릅니다. 퍼포먼스나 설치 작업에서 반복적 행위를 의식화하는 과정을 설명할 때 ritualize는 매우 정확하고 고급스러운 표현입니다."
     },
     {
       "id": 3,
       "type": "grammar",
       "source": "personal",
-      "work_title": "Fantôme 3008",
+      "work_title": "Hostis",
       "expression_key": null,
-      "sentence": "Using materials and interviews collected up until its demolition, and especially 3D scans of the building, ______ digitally reconstructed in collaboration with developer Robert Hulland.",
+      "sentence": "The exhibition takes place in the former premises of a Muslim funeral home, far removed ______ the conventional universe of contemporary art.",
       "dialogue": null,
-      "question": "분사구문(Using...) 뒤에 이어질 주어로 문법적으로 가장 올바른 것을 고르세요.",
+      "question": "전치사 빈칸에 가장 적절한 것을 고르세요.",
       "options": [
-        "A. we",
-        "B. it was",
-        "C. the building was",
-        "D. having been"
+        "A. from",
+        "B. of",
+        "C. off",
+        "D. with"
       ],
       "answer": "A",
-      "explanation": "분사구문 'Using materials...'의 의미상 주어는 자료를 '사용한' 주체, 즉 작가/개발자(we)여야 합니다. 'it was' 또는 'the building was'를 쓰면 건물이 자료를 사용한 것처럼 되어 현수식 수식어(dangling modifier) 오류가 생깁니다. 학술적 글쓰기에서는 이런 분사구문 뒤 주어 일치를 꼭 점검하세요."
+      "explanation": "'removed from'은 '~로부터 동떨어진'이라는 뜻의 고정 표현으로, 전시 공간과 미술계의 거리감을 표현할 때 자연스럽습니다. 'removed of/off/with'는 문법적으로 성립하지 않거나 다른 의미가 됩니다. 작가 텍스트에서 장소의 이질성을 강조할 때 'far removed from X'는 매우 유용한 구문입니다."
     },
     {
       "id": 4,
       "type": "grammar",
       "source": "personal",
-      "work_title": "Fantôme 3008",
+      "work_title": "Hostis",
       "expression_key": null,
-      "sentence": "As a prototype of a digital interactive exhibition, it ______ temporarily made accessible online in September 2024 during the European Heritage Days.",
+      "sentence": "This space, ______ demolition and originally chosen as a creative site, has been transformed into an unconventional indoor garden.",
       "dialogue": null,
-      "question": "특정 과거 시점(2024년 9월)에 일어난 완료된 사건을 나타내는 시제로 가장 적절한 것을 고르세요.",
+      "question": "빈칸에 가장 적절한 분사 형태를 고르세요.",
       "options": [
-        "A. was",
-        "B. has been",
-        "C. is",
-        "D. had been"
+        "A. awaiting",
+        "B. awaited",
+        "C. having awaited",
+        "D. to await"
       ],
       "answer": "A",
-      "explanation": "구체적인 과거 시점(in September 2024)이 명시되어 있으므로 과거시제 'was'가 맞습니다. 'has been'은 현재와 연결된 결과나 경험을 말할 때 쓰며, 명확한 과거 시점 표현과는 함께 쓰지 않습니다. 완료된 전시나 프로젝트를 날짜와 함께 서술할 때는 과거시제를 사용하는 습관을 들이세요."
+      "explanation": "공간이 '철거를 기다리는 중'이라는 능동적·진행 중인 상태를 나타내므로 현재분사 awaiting이 맞습니다. awaited는 수동(기다려지는)이 되어 의미가 어색하고, having awaited는 완료된 행위를 암시해 문맥과 맞지 않습니다. 공간이나 사물의 상태를 간결하게 묘사할 때 현재분사구(awaiting X)는 작가 서문에서 자주 쓰이는 효과적인 구문입니다."
     },
     {
       "id": 5,
@@ -85,17 +85,17 @@
       "source": "published",
       "work_title": null,
       "expression_key": null,
-      "sentence": "Gallerist Gianfranco Benedetti played a ______ role in introducing US and European audiences to Italian postwar art.",
+      "sentence": "Created to support original ______ on modern and contemporary art from Latin America and its diasporas, the grant offers $25,000 per project.",
       "dialogue": null,
-      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "question": "빈칸에 가장 알맞은 단어를 고르세요.",
       "options": [
-        "A. crucial",
-        "B. incidental",
-        "C. nominal",
-        "D. peripheral"
+        "A. scholarship",
+        "B. scholar",
+        "C. fellowship",
+        "D. tuition"
       ],
       "answer": "A",
-      "explanation": "'crucial'은 '결정적인, 매우 중요한'이라는 뜻으로 그의 공헌의 중요성을 강조합니다. incidental/nominal/peripheral은 모두 '부수적인, 명목상의, 주변적인'이라는 반대 뉘앙스라 문맥에 맞지 않습니다."
+      "explanation": "여기서 scholarship은 '장학금'이 아니라 '학술 연구, 학문적 성과'를 의미합니다. scholar는 사람(학자)을 가리키는 명사라 문법적으로 맞지 않고, fellowship(연구직)과 tuition(수업료)도 문맥에 맞지 않습니다. 학술적 맥락에서 scholarship이 '연구 성과'를 뜻한다는 점을 기억해두면 좋습니다."
     },
     {
       "id": 6,
@@ -105,15 +105,15 @@
       "expression_key": null,
       "sentence": "Colonialism did not end with independence but has been ______ through international debt and economic relationships that continue to benefit former imperial powers.",
       "dialogue": null,
-      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "question": "빈칸에 가장 알맞은 단어를 고르세요.",
       "options": [
         "A. perpetuated",
-        "B. eradicated",
-        "C. mitigated",
-        "D. suspended"
+        "B. perpetrated",
+        "C. permeated",
+        "D. perforated"
       ],
       "answer": "A",
-      "explanation": "'perpetuated'는 '지속시키다, 영속화하다'라는 뜻으로 식민주의적 구조가 계속 유지된다는 책의 주장과 일치합니다. eradicated(근절하다)와 mitigated(완화하다)는 정반대 의미이며 suspended(중단하다)도 문맥과 맞지 않습니다."
+      "explanation": "'지속되다, 영속화되다'라는 뜻의 perpetuated가 맞습니다. perpetrated(범죄를 저지르다)는 형태가 비슷해 혼동하기 쉬운 단어지만 뜻이 다르며, permeated(스며들다)와 perforated(구멍이 나다)는 문맥에 맞지 않습니다. perpetuate/perpetrate는 자주 혼동되는 짝이니 구분해서 기억하세요."
     },
     {
       "id": 7,
@@ -121,17 +121,17 @@
       "source": "original",
       "work_title": null,
       "expression_key": null,
-      "sentence": "The Gard Department building, ______ once served as a hospital and morgue, was demolished in 2023.",
+      "sentence": "It is essential that the artist ______ full control over the installation process.",
       "dialogue": null,
-      "question": "콤마로 구분된 비제한적 관계절에 들어갈 올바른 관계대명사를 고르세요.",
+      "question": "빈칸에 가장 적절한 동사 형태를 고르세요.",
       "options": [
-        "A. which",
-        "B. that",
-        "C. who",
-        "D. whom"
+        "A. retain",
+        "B. retains",
+        "C. retained",
+        "D. will retain"
       ],
       "answer": "A",
-      "explanation": "건물 이름이 이미 특정되어 있으므로 콤마와 함께 쓰이는 비제한적(non-defining) 관계절이 필요하며, 이 경우 'that'이 아닌 'which'를 써야 합니다. 'that'은 제한적 관계절에서만 쓰이고 콤마 뒤에는 올 수 없습니다. who/whom은 사람을 가리킬 때만 사용되므로 건물에는 맞지 않습니다."
+      "explanation": "'it is essential that' 다음에는 가정법 현재(동사원형)가 와야 하므로 retain이 맞습니다. retains는 3인칭 단수 현재형이지만 가정법 문맥에서는 사용하지 않으며, retained나 will retain도 형식에 맞지 않습니다. 그랜트 신청서나 전시 서문에서 'it is essential/important that + 주어 + 동사원형' 구조는 공식적이고 설득력 있는 어조를 줍니다."
     },
     {
       "id": 8,
@@ -139,87 +139,79 @@
       "source": "original",
       "work_title": null,
       "expression_key": null,
-      "sentence": "Scattered throughout the installation ______ six handwritten letters containing testimonies from former workers.",
+      "sentence": "She draws on ______ personal experience to inform her sculptural practice.",
       "dialogue": null,
-      "question": "도치된 문장 구조에서 주어와 수 일치가 올바른 동사를 고르세요.",
+      "question": "빈칸에 들어갈 관사로 가장 적절한 것을 고르세요.",
       "options": [
-        "A. are",
-        "B. is",
-        "C. has been",
-        "D. was"
+        "A. Ø (no article)",
+        "B. the",
+        "C. a",
+        "D. an"
       ],
       "answer": "A",
-      "explanation": "문장 앞에 장소 부사구가 와서 도치가 일어났지만 진짜 주어는 복수명사 'six handwritten letters'이므로 동사도 복수형 'are'와 일치해야 합니다. 도치 구문에서는 동사 바로 앞 명사가 아니라 실제 주어를 찾아 수를 맞추는 것이 중요합니다."
+      "explanation": "personal experience는 여기서 일반적이고 추상적인 개념으로 쓰였으므로 무관사(Ø)가 맞습니다. the를 쓰면 특정한 하나의 경험을 지칭하는 것이 되어 의미가 달라지고, a/an은 셀 수 없는 추상명사 앞에는 쓸 수 없습니다. 추상명사가 일반적 의미로 쓰일 때는 관사를 생략한다는 규칙을 기억하세요."
     },
     {
       "id": 9,
       "type": "expression",
       "source": "conversation",
       "work_title": null,
-      "expression_key": "it's been a rough week",
+      "expression_key": "something feels off",
       "sentence": null,
       "dialogue": [
         {
           "speaker": "A",
-          "line": "You look exhausted today."
+          "line": "Have you heard from Mia today?"
         },
         {
           "speaker": "B",
-          "line": "Yeah, three deadlines and almost no sleep."
+          "line": "No, she hasn't replied to any of my texts."
         },
         {
           "speaker": "A",
-          "line": "That sounds awful, are you okay?"
+          "line": "That's weird, she always answers quickly."
         },
         {
           "speaker": "B",
-          "line": "It's ______ week."
+          "line": "Yeah... ______."
         }
       ],
-      "question": "빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "question": "마지막 대화에 들어갈 가장 자연스러운 표현을 고르세요.",
       "options": [
-        "A. been a rough",
-        "B. had a blast",
-        "C. been a breeze",
-        "D. hit the ground running"
+        "A. something feels off",
+        "B. that's fair enough",
+        "C. no hard feelings",
+        "D. it's not a big deal"
       ],
       "answer": "A",
-      "explanation": "'it's been a rough week'는 '힘든 한 주였다'는 뜻으로, 수면 부족과 마감 스트레스를 토로하는 상황에 딱 맞습니다. 'had a blast'는 '아주 즐거웠다', 'been a breeze'는 '아주 쉬웠다', 'hit the ground running'은 '시작부터 바로 전속력으로 일하다'라는 뜻이라 모두 이 지친 상황과는 맞지 않습니다."
+      "explanation": "평소와 다른 상황에 대한 막연한 불안감, 즉 '뭔가 찝찝하다'는 의미이므로 something feels off가 정답입니다. that's fair enough는 '그럴 만하네'라는 수긍의 표현, no hard feelings는 '감정 상한 거 없어'(다툼 후 화해), it's not a big deal은 '별일 아니야'라는 뜻으로 모두 이 상황에 맞지 않습니다."
     },
     {
       "id": 10,
       "type": "expression",
       "source": "conversation",
       "work_title": null,
-      "expression_key": "I'll wing it",
+      "expression_key": "that's fair enough",
       "sentence": null,
       "dialogue": [
         {
           "speaker": "A",
-          "line": "Are you ready for the presentation tomorrow?"
+          "line": "I can't make it to dinner tonight, I'm exhausted."
         },
         {
           "speaker": "B",
-          "line": "Not really, I haven't prepared any slides."
-        },
-        {
-          "speaker": "A",
-          "line": "What are you going to do, then?"
-        },
-        {
-          "speaker": "B",
-          "line": "I'll ______ it."
+          "line": "______. You've had such a long week."
         }
       ],
-      "question": "빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "question": "마지막 대화에 들어갈 가장 자연스러운 표현을 고르세요.",
       "options": [
-        "A. wing",
-        "B. nail",
-        "C. blow",
-        "D. fake"
+        "A. that's fair enough",
+        "B. something feels off",
+        "C. no hard feelings",
+        "D. it's not a big deal"
       ],
       "answer": "A",
-      "explanation": "'I'll wing it'은 '준비 없이 즉흥적으로 해보겠다'는 뜻으로 슬라이드를 준비하지 못한 상황에 적합합니다. 'nail it'은 '완벽하게 해내다', 'blow it'은 '망치다', 'fake it'은 '아는 척하다, 꾸며내다'라는 뜻이라 이 맥락에서는 자연스럽지 않습니다."
+      "explanation": "상대의 사정을 듣고 '그럴 만하네, 이해해'라고 수긍하는 상황이므로 that's fair enough가 정답입니다. something feels off는 '뭔가 이상하다'는 불안감, no hard feelings는 다툼 후 '감정 상한 거 없어', it's not a big deal은 '별일 아니야'라는 의미로 이 맥락과 어울리지 않습니다."
     }
   ]
 }
