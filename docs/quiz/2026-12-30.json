@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T23:48:19.684986+00:00",
+  "personal_sources": [
+    "Collection des contenants en plastique",
+    "Baignade",
+    "Grotto"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Collection des contenants en plastique",
+      "expression_key": null,
+      "sentence": "These were the everyday ______ of daily life, sorted by kind inside transparent plastic boxes.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. residue",
+        "B. debris",
+        "C. sediment",
+        "D. remnant"
+      ],
+      "answer": "A",
+      "explanation": "'residue'는 일상에서 남은 흔적, 잔여물을 뜻하며 원문에서 실제로 쓰인 단어입니다. 'debris'는 잔해/파편(주로 파괴된 것), 'sediment'는 시간이 지나 가라앉은 침전물, 'remnant'는 남은 한 조각을 의미해 뉘앙스가 다릅니다. 작가 노트에서 일상적 행위의 축적된 흔적을 표현할 때 'residue'가 더 시적이고 정확합니다."
+    },
+    {
+      "id": 2,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Grotto",
+      "expression_key": null,
+      "sentence": "The building had previously housed the social and medical welfare services of the Département du Gard, before being sold to a private property developer and ______ for demolition as part of a new real-estate project.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. slated",
+        "B. scheduled",
+        "C. destined",
+        "D. doomed"
+      ],
+      "answer": "A",
+      "explanation": "'slated for demolition'은 공식적으로 철거가 계획되었다는 뜻의 관용적 표현으로 원문에 실제로 쓰였습니다. 'scheduled'도 의미는 비슷하지만 공공 행정·부동산 맥락에서는 'slated'가 더 자연스럽고 문어체적입니다. 건물의 역사나 재개발 서사를 설명할 때 이 콜로케이션을 익혀두면 유용합니다."
+    },
+    {
+      "id": 3,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Grotto",
+      "expression_key": null,
+      "sentence": "______ to begin from this place and make work specifically for it, in February 2021 I set up a tent in the basement.",
+      "dialogue": null,
+      "question": "문두에 들어갈 가장 자연스러운 분사구문 형태를 고르세요.",
+      "options": [
+        "A. Wanting",
+        "B. Want",
+        "C. To want",
+        "D. Having wanted"
+      ],
+      "answer": "A",
+      "explanation": "현재분사 'Wanting'은 주절의 행동과 동시에 존재하는 이유/동기를 표현할 때 가장 자연스럽습니다. 'Having wanted'는 그 바람이 주절 행동보다 먼저 끝났다는 뉘앙스를 주어 부적절합니다. 작업 동기를 설명하는 문장을 쓸 때 이런 분사구문을 활용하면 문장이 간결하고 전문적으로 보입니다."
+    },
+    {
+      "id": 4,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Grotto",
+      "expression_key": null,
+      "sentence": "I took the basement of this building as my studio and ______ there from 2020 to 2022.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 동사 형태를 고르세요.",
+      "options": [
+        "A. stayed",
+        "B. have stayed",
+        "C. was staying",
+        "D. had stayed"
+      ],
+      "answer": "A",
+      "explanation": "구체적인 과거 기간(from 2020 to 2022)이 명시되어 있고 그 작업이 이미 끝났으므로 단순과거 'stayed'가 맞습니다. 'have stayed'는 현재까지 이어지는 완료/경험을 뜻해 완료된 프로젝트 설명에는 부적절합니다. 작업 이력을 서술할 때 끝난 일은 단순과거, 현재까지 이어지는 활동은 현재완료로 구분하는 것이 중요합니다."
+    },
+    {
+      "id": 5,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "Colonialism did not end with independence but has been ______ through international debt and economic relationships that continue to benefit former imperial powers.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. perpetuated",
+        "B. eradicated",
+        "C. diminished",
+        "D. reconciled"
+      ],
+      "answer": "A",
+      "explanation": "'perpetuated'는 '지속되게 하다, 영속화하다'는 뜻으로 식민주의가 경제 구조를 통해 계속 이어진다는 기사의 논지와 맞습니다. 'eradicated'는 완전히 근절되었다는 반대 의미이고, 'diminished'나 'reconciled'는 문맥상 어색합니다. 비평적 글쓰기에서 구조적 지속성을 논할 때 자주 쓰이는 동사입니다."
+    },
+    {
+      "id": 6,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "The National Museum of Modern and Contemporary Art, Korea (MMCA) saw its highest-ever annual attendance in 2026, ______ 4 million visitors and climbing roughly 16% above last year's total.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. surpassing",
+        "B. plateauing at",
+        "C. falling short of",
+        "D. lagging behind"
+      ],
+      "answer": "A",
+      "explanation": "'surpassing'은 어떤 수치를 '넘어서다'는 뜻으로 관람객 수가 400만 명을 초과했다는 문맥과 정확히 맞습니다. 'plateauing at'은 정체되었다는 뜻, 'falling short of'와 'lagging behind'는 목표에 못 미쳤다는 반대 의미라 부적절합니다. 통계나 성과를 설명할 때 유용한 동사입니다."
+    },
+    {
+      "id": 7,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "If I had more time before the opening, I ______ the lighting completely.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 형태를 고르세요.",
+      "options": [
+        "A. would redesign",
+        "B. will redesign",
+        "C. would have redesigned",
+        "D. redesign"
+      ],
+      "answer": "A",
+      "explanation": "'If + 과거형(had)'은 2형 가정법으로, 현재나 가까운 미래의 가정 상황을 나타내므로 주절에는 'would + 동사원형'이 와야 합니다. 'would have redesigned'은 3형 가정법(과거 사실 반대)에 쓰이는 형태라 여기서는 틀립니다. 전시 준비 상황을 가정해 말할 때 이 구분이 중요합니다."
+    },
+    {
+      "id": 8,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "She ______ the damaged sculpture restored before the exhibition opened.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 사역동사 형태를 고르세요.",
+      "options": [
+        "A. had",
+        "B. made",
+        "C. did",
+        "D. was"
+      ],
+      "answer": "A",
+      "explanation": "'have something done'은 전문가에게 어떤 일을 '시켜서 하게 하다'는 사역 구문으로, 복원 작업을 타인에게 맡겼다는 뜻에 맞습니다. 'made'는 뒤에 목적어+동사원형(능동)이 와야 하므로 'restored'와 함께 쓸 수 없습니다. 작품 복원이나 제작을 외주로 맡긴 경험을 설명할 때 유용한 구문입니다."
+    },
+    {
+      "id": 9,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "let's not make a scene",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "I'm so annoyed, I want to yell at him in front of everyone."
+        },
+        {
+          "speaker": "B",
+          "line": "I get it, but people are already staring."
+        },
+        {
+          "speaker": "A",
+          "line": "Fine, I'll just ask for a refund quietly then."
+        },
+        {
+          "speaker": "B",
+          "line": "Good idea. Let's not ______ in the restaurant."
+        }
+      ],
+      "question": "마지막 대사의 빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. make a scene",
+        "B. jump the gun",
+        "C. beat around the bush",
+        "D. let the cat out of the bag"
+      ],
+      "answer": "A",
+      "explanation": "공공장소에서 소란을 피우지 말자는 의미이므로 'make a scene'(소란 피우다)이 정답입니다. 'jump the gun'은 성급하게 행동하다, 'beat around the bush'는 요점을 피해 말하다, 'let the cat out of the bag'은 비밀을 무심코 누설하다는 뜻으로 이 상황과 맞지 않습니다."
+    },
+    {
+      "id": 10,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "let's not get ahead of ourselves",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "I think we're definitely getting that apartment!"
+        },
+        {
+          "speaker": "B",
+          "line": "The landlord hasn't even called back yet."
+        },
+        {
+          "speaker": "A",
+          "line": "I already started packing boxes."
+        },
+        {
+          "speaker": "B",
+          "line": "Let's not ______ until we get confirmation."
+        }
+      ],
+      "question": "마지막 대사의 빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. get ahead of ourselves",
+        "B. bite off more than we can chew",
+        "C. burn our bridges",
+        "D. cut corners"
+      ],
+      "answer": "A",
+      "explanation": "아직 확정되지 않은 일을 미리 기대하지 말자는 뜻이므로 'get ahead of ourselves'(김칫국부터 마시지 말자)가 정답입니다. 'bite off more than we can chew'는 감당 못할 일을 벌이다, 'burn our bridges'는 관계를 돌이킬 수 없게 끊다, 'cut corners'는 절차를 대충 줄이다는 뜻으로 이 상황과 맞지 않습니다."
+    }
+  ]
+}
