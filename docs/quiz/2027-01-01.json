@@ -1,0 +1,225 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T21:42:10.787037+00:00",
+  "personal_sources": [
+    "Premières pierres",
+    "Columbarium I",
+    "Columbarium V"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Premières pierres",
+      "expression_key": null,
+      "sentence": "Concrete — crushed and fired stone — builds the city, and its ______ then returns wearing the appearance of stone.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. debris",
+        "B. rubbish",
+        "C. wreckage",
+        "D. residue"
+      ],
+      "answer": "A",
+      "explanation": "'debris'는 부서진 건축 자재의 잔해를 가리키는 데 적합한 단어로, 콘크리트 파편을 설명하는 문맥에 정확히 맞습니다. 'wreckage'는 주로 사고나 충돌로 인한 잔해에, 'rubbish'는 일상적 쓰레기에, 'residue'는 화학적·물리적 잔류물에 쓰이므로 이 문맥에서는 어색합니다. 작가노트에서 건축 재료의 잔해를 언급할 때 'debris'를 쓰면 더 정제된 인상을 줄 수 있습니다."
+    },
+    {
+      "id": 2,
+      "type": "vocabulary",
+      "source": "personal",
+      "work_title": "Columbarium V",
+      "expression_key": null,
+      "sentence": "The six pigeon bodies ______ here are among those collected from abandoned residential buildings in the Pissevin district of Nîmes.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. interred",
+        "B. buried",
+        "C. entombed",
+        "D. enshrined"
+      ],
+      "answer": "A",
+      "explanation": "'interred'는 격식 있는 매장을 뜻하는 단어로, 작품 설명처럼 의례적·예술적 맥락의 글쓰기에 잘 어울립니다. 'buried'는 더 일상적인 표현이라 같은 격조를 주지 못하고, 'entombed'는 무덤에 봉인하듯 과장된 느낌, 'enshrined'는 신성하게 모신다는 뜻으로 의미가 다릅니다. 전시 텍스트나 작품 설명에서 죽음을 다룰 때 'interred'를 쓰면 더 문학적인 톤을 만들 수 있습니다."
+    },
+    {
+      "id": 3,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Premières pierres",
+      "expression_key": null,
+      "sentence": "Since 2018, I ______ on Premières pierres, a series of \"fake stones\" made by printing images of rock onto fragments of concrete gathered in the city.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 자연스러운 시제를 고르세요.",
+      "options": [
+        "A. have been working",
+        "B. am working",
+        "C. worked",
+        "D. had worked"
+      ],
+      "answer": "A",
+      "explanation": "'since + 특정 연도'와 함께 현재까지 이어지는 진행 중인 작업을 나타낼 때는 현재완료진행형이 가장 자연스럽습니다. 'worked'는 과거에 끝난 일처럼 들려 현재까지 지속되는 프로젝트의 의미를 잃게 됩니다. 아티스트 스테이트먼트에서 '2018년부터 지금까지 진행 중'이라는 뉘앙스를 살리려면 이 구조를 적극 활용하세요."
+    },
+    {
+      "id": 4,
+      "type": "grammar",
+      "source": "personal",
+      "work_title": "Premières pierres",
+      "expression_key": null,
+      "sentence": "Submerging the concrete and lifting it back out — the gesture resembles ______ rite in which a being is plunged into water and raised again, bringing back to life what was dead.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 관사를 고르세요.",
+      "options": [
+        "A. a",
+        "B. the",
+        "C. Ø (no article)",
+        "D. an"
+      ],
+      "answer": "A",
+      "explanation": "'rite'는 가산명사이며 여기서는 특정한 의례가 아니라 일반적인 유형의 의례에 비유하는 것이므로 부정관사 'a'가 적절합니다. 'the'는 특정한 의례를 가리킬 때 쓰이므로 과도하게 한정적이고, 무관사는 불가산·복수명사에 쓰이며, 'an'은 모음 발음 앞에서만 사용하는데 'rite'는 자음 발음으로 시작하므로 오답입니다. 작품 설명에서 은유적 비유를 들 때 이런 부정관사 선택이 문장의 일반성을 살려줍니다."
+    },
+    {
+      "id": 5,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "The conflict has made it harder to ______ the deadly outbreak of Ebola.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. contain",
+        "B. sustain",
+        "C. restrain",
+        "D. detain"
+      ],
+      "answer": "A",
+      "explanation": "'contain'은 질병이나 화재 등의 확산을 억제한다는 뜻으로 이 문맥에 정확히 맞습니다. 'restrain'은 사람이나 감정을 억누를 때, 'detain'은 구금하다, 'sustain'은 유지하다는 뜻이라 전염병 확산 억제라는 의미와는 맞지 않습니다."
+    },
+    {
+      "id": 6,
+      "type": "vocabulary",
+      "source": "published",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "The Front for the Refoundation of the Nation (FRN), a rebel ______, agreed to a one-month ceasefire with the government.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "options": [
+        "A. alliance",
+        "B. coalition",
+        "C. faction",
+        "D. insurgency"
+      ],
+      "answer": "A",
+      "explanation": "기사 원문에서 FRN은 'a rebel alliance'로 명시되어 있습니다. 'coalition'은 보통 정당이나 국가 간의 연합에 쓰이고, 'faction'은 한 집단 내부의 분파를, 'insurgency'는 무장봉기 자체를 가리켜 이 문맥과는 미묘하게 어긋납니다."
+    },
+    {
+      "id": 7,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "______ beauty of ruins lies in their silence.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 관사를 고르세요.",
+      "options": [
+        "A. The",
+        "B. A",
+        "C. Ø (no article)",
+        "D. An"
+      ],
+      "answer": "A",
+      "explanation": "'beauty of ruins'처럼 of구로 한정된 추상명사는 특정한 대상을 가리키므로 정관사 'the'가 필요합니다. 부정관사나 무관사는 일반적 진술에 쓰이지만, 이 문장은 'of ruins'로 이미 한정되어 있어 'the'가 문법적으로 맞습니다."
+    },
+    {
+      "id": 8,
+      "type": "grammar",
+      "source": "original",
+      "work_title": null,
+      "expression_key": null,
+      "sentence": "Scattered across the demolition site ______ countless shards of broken concrete.",
+      "dialogue": null,
+      "question": "빈칸에 들어갈 가장 적절한 동사를 고르세요.",
+      "options": [
+        "A. was",
+        "B. were",
+        "C. is",
+        "D. has been"
+      ],
+      "answer": "B",
+      "explanation": "도치된 문장에서 진짜 주어는 뒤에 오는 'countless shards'이며 복수형이므로 동사도 복수형 'were'를 써야 합니다. 'was', 'is', 'has been'은 모두 단수 동사 형태라 복수 주어와 일치하지 않습니다."
+    },
+    {
+      "id": 9,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "I'll wing it",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "Have you rehearsed what you're going to say at dinner tonight?"
+        },
+        {
+          "speaker": "B",
+          "line": "Not really, I don't even have notes."
+        },
+        {
+          "speaker": "A",
+          "line": "Isn't that a bit risky?"
+        },
+        {
+          "speaker": "B",
+          "line": "I'll just ______."
+        }
+      ],
+      "question": "마지막 대사의 빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. wing it",
+        "B. play it by ear",
+        "C. sleep on it",
+        "D. call it a day"
+      ],
+      "answer": "A",
+      "explanation": "'wing it'은 준비 없이 즉흥적으로 한다는 뜻으로, 연습 없이 저녁 식사 자리에서 말할 것이라는 B의 상황에 정확히 맞습니다. 'play it by ear'는 상황을 봐가며 결정한다는 뜻으로 비슷하지만 '지금 당장 즉흥적으로 한다'는 뉘앙스는 약하고, 'sleep on it'은 결정 전에 하룻밤 생각해본다는 뜻, 'call it a day'는 하루 일을 끝낸다는 뜻이라 문맥과 맞지 않습니다."
+    },
+    {
+      "id": 10,
+      "type": "expression",
+      "source": "conversation",
+      "work_title": null,
+      "expression_key": "I'm easing into it",
+      "sentence": null,
+      "dialogue": [
+        {
+          "speaker": "A",
+          "line": "How's the new apartment? Are you settled yet?"
+        },
+        {
+          "speaker": "B",
+          "line": "It's only been a week, so not fully."
+        },
+        {
+          "speaker": "A",
+          "line": "Still adjusting to everything?"
+        },
+        {
+          "speaker": "B",
+          "line": "Yeah, I'm ______."
+        }
+      ],
+      "question": "마지막 대사의 빈칸에 들어갈 가장 자연스러운 표현을 고르세요.",
+      "options": [
+        "A. easing into it",
+        "B. getting the hang of it",
+        "C. settling in",
+        "D. calling it quits"
+      ],
+      "answer": "A",
+      "explanation": "'ease into something'은 새로운 환경이나 상황에 천천히, 점진적으로 적응해간다는 뜻으로 이사 후 적응 중인 B의 상황에 정확히 맞습니다. 'getting the hang of it'은 기술이나 방법을 익힌다는 뜻, 'settling in'은 새로운 곳에 자리잡는다는 비슷한 뜻이지만 '천천히'라는 점진성의 뉘앙스가 약하며, 'calling it quits'는 그만둔다는 뜻이라 문맥과 반대됩니다."
+    }
+  ]
+}
